@@ -4,173 +4,176 @@
 
 Tradução brasileira não oficial de **School Days HQ** para PC.
 
-> **Status: concluído**
+> **School Days HQ:** tradução concluída e validada para **v1.02**.
 >
-> Compatibilidade: **School Days HQ v1.02**.
->
-> O patch de usuário final é composto por `Script.GPK` e `System.GPK`.
+> **Shiny Days:** a mesma pipeline técnica agora é compatível com a versão **1.01e** (após o patch oficial de correção da JAST). A tradução PT-BR de Shiny Days ainda não é uma release concluída.
 
-Este projeto não distribui o jogo completo nem arquivos GPK originais. Os arquivos proprietários necessários para reconstrução devem vir da instalação do próprio usuário.
+Este projeto não distribui o jogo completo, GPKs originais ou outros assets proprietários. Os arquivos necessários para extração/reconstrução devem vir da instalação do próprio usuário.
 
-## Escopo do repositório
+## O que mudou
 
-A **pipeline documentada neste repositório é dedicada à tradução dos diálogos e escolhas para PT-BR**, culminando na reconstrução do `Script.GPK`.
+A pipeline deixou de assumir exclusivamente a estrutura fixa de School Days HQ e agora suporta também Shiny Days:
 
-As modificações gráficas de interface feitas separadamente em `System.GPK` — por exemplo TITLE, MENUBAR, OPTION, SAVELOAD, BACKLOG, EXIT, ROUTEMAP, REPLAY e SCREEN/TELOP — **não fazem parte desta pipeline de diálogos**. Elas são um patch separado e não são necessárias para reproduzir o fluxo ORS → XML → ORS → Script.GPK.
+- pastas ORS numeradas são descobertas dinamicamente; não é mais obrigatório existir `00..05`;
+- XMLs PT-BR numerados também são descobertos dinamicamente;
+- quebras de linha reais dentro de `PrintText` são convertidas novamente para a sequência literal `\n` do ORS;
+- o repacker detecta automaticamente variantes conhecidas de PIDX/XOR e compressão;
+- suporte confirmado à chave de PIDX de Shiny Days:
+  `F0 D0 BC 05 54 AC 68 A9 F1 7C 8E 3D 64 0B F3 AA`;
+- o patcher de `System.GPK` aceita `FONTDATA_ENG.DAT` de tamanho diferente e reconstrói offsets/PIDX;
+- o mesmo fluxo de ORS → XML → ORS → GPK pode ser usado nos dois jogos.
 
-O utilitário de fonte em `TOOLS/system_font_patch_v3_project.py` é mantido como ferramenta auxiliar de compatibilidade da versão final do patch, não como parte do fluxo principal de tradução dos diálogos.
+## Compatibilidade
 
-## Instalação
+### School Days HQ
 
-1. Instale **School Days HQ** e confirme que o jogo abre normalmente.
-2. Aplique a atualização oficial **1.02**: https://schooldays.us/support
-3. Faça backup de `Script.GPK` e `System.GPK` da pasta `Packs\`.
-4. Baixe a versão mais recente em **Releases**:
-   https://github.com/tsubaki-0x/SchoolDaysHQ-PTBR/releases
-5. Extraia o pacote e copie `Script.GPK` e `System.GPK` para:
+- alvo do patch PT-BR publicado: **School Days HQ v1.02 (JAST USA)**;
+- o patch final de usuário usa `Script.GPK` + `System.GPK`;
+- a versão Remastered não é alvo deste repositório.
 
-```text
-School Days HQ\Packs\
-```
+Atualização oficial:
+https://schooldays.us/support
 
-6. Confirme a substituição e inicie o jogo.
+### Shiny Days
 
-A ordem correta é:
+O fluxo foi validado usando **Shiny Days com o patch oficial JAST 1.01e aplicado antes da extração**.
 
-```text
-School Days HQ
-        ↓
-Atualização oficial 1.02
-        ↓
-Patch PT-BR
-        ↓
-Jogar
-```
+Segundo as notas do patch 1.01e, ele corrige:
 
-Se a atualização 1.02 for aplicada novamente depois do PT-BR, reaplique o patch PT-BR.
+- ending de Minami, incluindo novos créditos e crash;
+- nós do Route Map e recálculo da porcentagem;
+- splash screens ausentes;
+- bug de Story Route ligado ao Kokoro Bad End;
+- uniforme incorreto na rota da Inori;
+- pequenos erros de texto.
 
-### Tutorial em vídeo
+A JAST também observa que esse patch **não corrige o problema de save**. As orientações fornecidas são executar o jogo como Administrador ou ajustar as permissões da pasta de instalação para permitir gravação. Problemas de estabilidade ligados a driver, GPU, codecs ou engine ainda podem existir; as sugestões incluem ajustar a GPU, instalar codecs de terceiros e testar modo de compatibilidade com Windows 7.
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=zgHaBVeXS-Q">
-    <img src="https://img.youtube.com/vi/zgHaBVeXS-Q/maxresdefault.jpg" alt="Tutorial de instalação — School Days HQ PT-BR" width="720">
-  </a>
-</p>
+> Para manter o baseline consistente, extraia `Script.GPK` e `System.GPK` **depois** de aplicar a 1.01e.
 
-<p align="center"><strong><a href="https://www.youtube.com/watch?v=zgHaBVeXS-Q">Assistir ao tutorial de instalação</a></strong></p>
-
-## Pipeline de diálogos
+## Pipeline recomendada
 
 ```text
-ORIGINAL\Script\ENGLISH\00..05
+ORIGINAL\Script\ENGLISH\<pastas numeradas existentes>
         │
         ▼
-TOOLS\ors2xml_fixed_v5_folders.py
+TOOLS\ors2xml_fixed_v6_dynamic_folders.py
         │
         ▼
-XML\ORIGINAL_EN\00.xml .. 05.xml
+XML\ORIGINAL_EN\<n>.xml
         │
         ▼
-XML\PT_BR\00.xml .. 05.xml
+XML\PT_BR\<n>.xml
         │
         ▼
-TOOLS\xml2ors_fixed_v4_ptbr_folder.py
+TOOLS\xml2ors_fixed_v6_dynamic_multiline.py
         │
         ▼
 BUILD\Script
         │
         ▼
-TOOLS\gpk_repack_v5_robust.py
+TOOLS\gpk_repack_v7_school_shiny.py
         │
         ▼
 OUTPUT\Script.GPK
 ```
 
-Os arquivos em `XML\ORIGINAL_EN` são **gerados localmente** a partir da instalação do usuário e não são versionados no repositório.
+Não existe mais uma faixa obrigatória como `00..05`. A pipeline descobre as pastas/XMLs cujo nome é numérico e exige correspondência entre os pares existentes.
 
 ### Execução básica
 
-Coloque os arquivos extraídos do seu próprio `Script.GPK` em:
-
-```text
-ORIGINAL\Script\ENGLISH\00
-ORIGINAL\Script\ENGLISH\01
-ORIGINAL\Script\ENGLISH\02
-ORIGINAL\Script\ENGLISH\03
-ORIGINAL\Script\ENGLISH\04
-ORIGINAL\Script\ENGLISH\05
-```
-
-Depois execute:
-
 ```bat
 cd TOOLS
-python ors2xml_fixed_v5_folders.py
-python xml2ors_fixed_v4_ptbr_folder.py
-python gpk_repack_v5_robust.py
+python ors2xml_fixed_v6_dynamic_folders.py
+python xml2ors_fixed_v6_dynamic_multiline.py
+python gpk_repack_v7_school_shiny.py
 ```
 
-Para o repack automático, coloque também o `Script.GPK` da sua própria instalação em:
+Coloque o GPK original correspondente à instalação usada como base em:
 
 ```text
 ORIGINAL\Script_original.GPK
 ```
 
-O arquivo final será criado em:
+A saída será:
 
 ```text
 OUTPUT\Script.GPK
 ```
 
-## Validações principais
+## Fonte / System.GPK
 
-A pipeline foi construída para falhar antes de substituir uma BUILD válida quando encontra problemas. Entre as verificações estão:
-
-- XML inválido;
-- `<File>` ausente, duplicado ou inesperado;
-- `PrintText` e `SetSELECT` ausentes ou adicionais;
-- IDs `PTxxxx` e `SELxxxx` fora de ordem ou duplicados;
-- TABs e quebras de linha perigosas;
-- quantidade de comandos diferente do ORS original;
-- estrutura e ordem do PIDX alteradas;
-- conteúdo lógico do GPK gerado diferente da BUILD;
-- preservação de entradas raw e do prefixo original do GPK.
-
-Regra de debugging usada no projeto:
+O fluxo auxiliar de fonte agora usa:
 
 ```text
-XML
-↓
-ORS
-↓
-BUILD
-↓
-GPK
-↓
-arquivo instalado
-↓
-jogo
+ORIGINAL\System_original.GPK
+SYSTEM\FONTDATA_ENG.DAT
+        ↓
+TOOLS\system_font_patch_v4_school_shiny.py
+        ↓
+OUTPUT\System.GPK
 ```
 
-Quando houver dúvida sobre qual arquivo está instalado, compare SHA-256:
+O patcher novo:
+
+- detecta automaticamente o formato de School Days HQ ou Shiny Days;
+- aceita `FONTDATA_ENG.DAT` maior ou menor;
+- recalcula offsets posteriores;
+- reconstrói o PIDX preservando a proteção/codec detectados;
+- preserva byte a byte os demais recursos;
+- valida estruturalmente a tabela Unicode e os glifos 48×48;
+- só substitui a saída após pós-validação completa.
+
+## Descoberta da chave XOR do Shiny Days
+
+A ferramenta:
 
 ```bat
-certutil -hashfile "C:\CAMINHO\Script.GPK" SHA256
-certutil -hashfile "D:\JOGO\Packs\Script.GPK" SHA256
+python find_shiny_xor_key.py "<PASTA_DO_JOGO>" "<Script_original.GPK>"
 ```
+
+varre EXEs/DLLs e testa sequências de 16 bytes como possíveis chaves do PIDX. No executável analisado de Shiny Days, a chave validada foi:
+
+```text
+F0 D0 BC 05 54 AC 68 A9 F1 7C 8E 3D 64 0B F3 AA
+```
+
+Ela produz um PIDX zlib válido e foi incorporada ao repacker e ao patcher de System.
+
+## Validações principais
+
+A pipeline foi feita para falhar antes de substituir uma BUILD/saída válida. Entre as verificações:
+
+- XML malformado;
+- `<File>` ausente, duplicado ou inesperado;
+- `PrintText`/`SetSELECT` ausentes ou adicionais;
+- IDs `PTxxxx`/`SELxxxx` inválidos;
+- TABs perigosos;
+- pares XML/pasta numerada inconsistentes;
+- conversão multiline segura para `\n`;
+- nomes e ordem do PIDX;
+- conteúdo lógico de entradas DFLT;
+- preservação de entradas raw;
+- preservação dos streams não modificados;
+- codec/proteção do PIDX;
+- validação pós-repack antes de substituir a saída anterior.
 
 ## Estrutura do repositório
 
 ```text
 SchoolDaysHQ-PTBR\
-├── ORIGINAL\          # entradas locais do usuário; arquivos do jogo não são versionados
+├── ORIGINAL\
+│   ├── Script_original.GPK       # local; não versionado
+│   ├── System_original.GPK       # local; não versionado
+│   └── Script\ENGLISH\...      # extração local
 ├── XML\
-│   ├── ORIGINAL_EN\   # gerado localmente
-│   └── PT_BR\         # tradução PT-BR
-├── TOOLS\             # pipeline e ferramentas de validação/repack
-├── SYSTEM\            # área auxiliar; sem assets proprietários versionados
-├── BUILD\             # saída intermediária local
-├── OUTPUT\            # GPKs gerados localmente
+│   ├── ORIGINAL_EN\
+│   └── PT_BR\
+├── TOOLS\
+├── SYSTEM\
+│   └── FONTDATA_ENG.DAT          # local; não versionado
+├── BUILD\
+├── OUTPUT\
 ├── docs\
 ├── .gitignore
 ├── LICENSE
@@ -185,12 +188,12 @@ SchoolDaysHQ-PTBR\
 
 ## Origem das ferramentas
 
-A base inicial de ferramentas utilizada no projeto é:
+A base inicial de parte das ferramentas foi:
 
 **21-ko — School-Days-Translation-Tools**  
 https://github.com/21-ko/School-Days-Translation-Tools
 
-O projeto original é licenciado sob **Apache License 2.0**. Esta versão contém adaptações para o fluxo PT-BR, validação estrutural, BUILD transacional, repack robusto e diagnóstico adicional.
+O projeto original é licenciado sob Apache License 2.0. Esta versão contém adaptações para PT-BR, validação estrutural, BUILD transacional, repack robusto, descoberta dinâmica de pastas e suporte técnico a mais de uma variante GPK.
 
 ## Uso de IA
 
@@ -204,6 +207,4 @@ Ferramentas de IA foram utilizadas como apoio na análise técnica, debugging, c
 
 ## Direitos autorais
 
-Este é um projeto independente de fã e não possui vínculo oficial com os desenvolvedores ou publicadores de **School Days HQ**. Os direitos sobre o jogo e seus recursos pertencem aos respectivos detentores.
-
-A licença deste repositório cobre o **código-fonte e a documentação próprios/derivados conforme indicado**, não concede direitos sobre School Days HQ nem sobre seus assets, textos, marcas ou demais conteúdos proprietários.
+Projeto independente de fã, sem vínculo oficial com os desenvolvedores ou publicadores. A licença do repositório cobre o código/documentação próprios ou derivados conforme indicado; não concede direitos sobre School Days HQ, Shiny Days ou seus assets proprietários.
