@@ -1,9 +1,19 @@
 # SYSTEM
 
-Esta pasta é reservada para arquivos auxiliares locais relacionados ao `System.GPK`.
+Área local para recursos auxiliares de `System.GPK`.
 
-A pipeline principal documentada neste repositório é dedicada à tradução de diálogos e escolhas em `Script.GPK`.
+Para o patch de fonte atual, coloque:
 
-Modificações gráficas de interface feitas separadamente em `System.GPK` não fazem parte dessa pipeline principal e não são necessárias para reproduzir o fluxo ORS → XML → ORS → Script.GPK.
+```text
+SYSTEM\FONTDATA_ENG.DAT
+```
 
-Assets proprietários extraídos do jogo e arquivos `.GPK` não devem ser versionados aqui.
+e execute:
+
+```bat
+python TOOLS\system_font_patch_v4_school_shiny.py
+```
+
+O patcher suporta School Days HQ e Shiny Days, aceita alteração de tamanho do FONTDATA e reconstrói o PIDX/offsets quando necessário.
+
+Assets proprietários e GPKs não devem ser versionados.
