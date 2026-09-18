@@ -1,12 +1,23 @@
 # XML/ORIGINAL_EN
 
-Esta pasta é preenchida localmente por:
+Gerado localmente por:
 
 ```bat
-python TOOLS\ors2xml_fixed_v5_folders.py
+python TOOLS\ors2xml_fixed_v6_dynamic_folders.py
 ```
 
-Ela recebe:
+O script cria um XML para cada pasta numérica encontrada em `ORIGINAL\Script\ENGLISH`.
+
+Exemplo:
+
+```text
+01.xml
+02.xml
+03.xml
+04.xml
+```
+
+ou, em outra instalação:
 
 ```text
 00.xml
@@ -17,4 +28,4 @@ Ela recebe:
 05.xml
 ```
 
-Esses arquivos são derivados dos ORS originais da instalação do usuário e, por isso, não são versionados no repositório.
+Esses XMLs derivam dos ORS originais do usuário e não são versionados.
