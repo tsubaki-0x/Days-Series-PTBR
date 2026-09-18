@@ -1,13 +1,15 @@
 # OUTPUT
 
-Diretório de saída final gerado localmente.
+Saídas finais locais.
 
-A pipeline de diálogos gera:
+A pipeline pode gerar:
 
 ```text
 OUTPUT\Script.GPK
+OUTPUT\System.GPK
 ```
 
-Ferramentas auxiliares podem gerar também uma `System.GPK` local, dependendo do fluxo usado pelo responsável pelo projeto.
+- `Script.GPK`: `gpk_repack_v7_school_shiny.py`
+- `System.GPK`: `system_font_patch_v4_school_shiny.py`
 
-Arquivos `.GPK` gerados não devem ser versionados no repositório; distribuições para usuários finais devem ser publicadas pela aba **Releases**.
+Os GPKs gerados não devem ser versionados; distribuições de usuário final devem usar Releases quando aplicável.
