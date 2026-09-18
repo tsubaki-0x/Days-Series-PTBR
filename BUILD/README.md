@@ -1,13 +1,13 @@
 # BUILD
 
-Diretório de saída intermediária gerado localmente pela pipeline.
+Saída intermediária local.
 
-`xml2ors_fixed_v4_ptbr_folder.py` cria:
+`xml2ors_fixed_v6_dynamic_multiline.py` cria:
 
 ```text
 BUILD\Script\
 ```
 
-Essa estrutura é usada pelo repacker para gerar `OUTPUT\Script.GPK`.
+A estrutura preserva as pastas numeradas existentes no jogo-base e é consumida por `gpk_repack_v7_school_shiny.py`.
 
-Os arquivos desta pasta são gerados e não devem ser versionados.
+Os arquivos gerados aqui não devem ser versionados.
