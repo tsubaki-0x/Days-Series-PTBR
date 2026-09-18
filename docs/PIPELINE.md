@@ -1,115 +1,105 @@
-# Pipeline de tradução de diálogos
+# Pipeline de tradução — School Days HQ / Shiny Days
 
-Esta documentação cobre **somente a pipeline de tradução dos diálogos e escolhas** de School Days HQ para PT-BR.
+Esta documentação cobre a pipeline de **diálogos e escolhas** usada no projeto.
 
-As modificações gráficas de interface feitas separadamente em `System.GPK` não fazem parte deste fluxo.
+- **School Days HQ:** baseline validado em v1.02.
+- **Shiny Days:** baseline técnico usado no desenvolvimento: versão com o patch oficial JAST **1.01e** aplicado.
 
 ## Visão geral
 
 ```text
-ORIGINAL\Script\ENGLISH\00..05
+ORIGINAL\Script\ENGLISH\<pastas numeradas>
         ↓
-TOOLS\ors2xml_fixed_v5_folders.py
+TOOLS\ors2xml_fixed_v6_dynamic_folders.py
         ↓
-XML\ORIGINAL_EN\00.xml .. 05.xml
+XML\ORIGINAL_EN\<n>.xml
         ↓
-XML\PT_BR\00.xml .. 05.xml
+XML\PT_BR\<n>.xml
         ↓
-TOOLS\xml2ors_fixed_v4_ptbr_folder.py
+TOOLS\xml2ors_fixed_v6_dynamic_multiline.py
         ↓
 BUILD\Script
         ↓
-TOOLS\gpk_repack_v5_robust.py
+TOOLS\gpk_repack_v7_school_shiny.py
         ↓
 OUTPUT\Script.GPK
 ```
 
-## 1. Preparar os arquivos originais
+## 1. Preparar os originais
 
-Extraia os ORS do seu próprio `Script.GPK` e organize em:
+Extraia o `Script.GPK` da sua própria instalação e preserve a estrutura interna sob:
 
 ```text
-ORIGINAL\Script\ENGLISH\00
-ORIGINAL\Script\ENGLISH\01
-ORIGINAL\Script\ENGLISH\02
-ORIGINAL\Script\ENGLISH\03
-ORIGINAL\Script\ENGLISH\04
-ORIGINAL\Script\ENGLISH\05
+ORIGINAL\Script\ENGLISH\
 ```
 
-A estrutura e nomes devem permanecer iguais aos originais.
+As subpastas precisam apenas ter nomes numéricos, por exemplo:
+
+```text
+01
+02
+03
+04
+```
+
+ou:
+
+```text
+00
+01
+02
+03
+04
+05
+```
+
+Não há mais uma quantidade/faixa fixa.
+
+Para Shiny Days, aplique primeiro a correção oficial JAST 1.01e e só então use os GPKs resultantes como baseline.
 
 ## 2. ORS → XML
 
-Execute:
-
 ```bat
-cd TOOLS
-python ors2xml_fixed_v5_folders.py
+python ors2xml_fixed_v6_dynamic_folders.py
 ```
 
-Saída:
+O script descobre automaticamente as pastas numéricas existentes e gera XMLs correspondentes em:
 
 ```text
-XML\ORIGINAL_EN\00.xml
-...
-XML\ORIGINAL_EN\05.xml
+XML\ORIGINAL_EN\
 ```
 
-Cada `PrintText` recebe um ID `PTxxxx` e cada `SetSELECT` recebe um ID `SELxxxx`. Esses IDs são usados para detectar exclusões, duplicações ou mudanças de ordem.
+Cada `PrintText` recebe `PTxxxx`; cada `SetSELECT`, `SELxxxx`.
 
-Os ORS esperados pela pipeline são tratados como **UTF-8 sem BOM** e usam **TAB** como separador de campos.
+## 3. Tradução
 
-## 3. Traduzir os XMLs
-
-Copie os XMLs gerados para:
+Copie os XMLs para:
 
 ```text
 XML\PT_BR\
 ```
 
-Traduza apenas:
+Traduza somente:
 
-- o texto entre `<PrintText>...</PrintText>`;
-- `sel1` e `sel2` de `<SetSELECT>`;
-- opcionalmente o atributo `name` de `<PrintText>` quando fizer sentido traduzir nomes genéricos.
+- texto interno de `PrintText`;
+- `sel1` e `sel2`;
+- opcionalmente `name` em nomes genéricos, se deliberado.
 
-Não altere:
-
-- IDs;
-- `name` de `<File>`;
-- quantidade de elementos;
-- ordem dos elementos;
-- estrutura XML.
+Não altere IDs, nomes de `File`, contagem ou ordem.
 
 ## 4. XML → ORS
 
-Execute:
-
 ```bat
-python xml2ors_fixed_v4_ptbr_folder.py
+python xml2ors_fixed_v6_dynamic_multiline.py
 ```
 
-Antes de criar a BUILD, a ferramenta valida:
+O script pareia dinamicamente XMLs numerados com pastas numeradas. Uma quebra de linha real encontrada dentro de `PrintText` é normalizada para `\n` literal no ORS. TAB continua proibido porque separa campos.
 
-- arquivos ausentes, duplicados ou inesperados;
-- contagem de `PrintText` e `SetSELECT`;
-- IDs faltando, duplicados ou fora de ordem;
-- TABs e quebras de linha perigosas;
-- tags inesperadas;
-- estrutura do XML.
+A BUILD só substitui a anterior após pré-validação completa.
 
-A BUILD é criada em área temporária e só substitui a BUILD anterior se toda a validação passar.
+## 5. Repack de Script.GPK
 
-Saída:
-
-```text
-BUILD\Script\
-```
-
-## 5. BUILD → Script.GPK
-
-Coloque o `Script.GPK` original da sua própria instalação em:
+Coloque o original em:
 
 ```text
 ORIGINAL\Script_original.GPK
@@ -118,33 +108,45 @@ ORIGINAL\Script_original.GPK
 Execute:
 
 ```bat
-python gpk_repack_v5_robust.py
+python gpk_repack_v7_school_shiny.py
 ```
 
-Saída:
+O repacker detecta automaticamente o PIDX. Variantes conhecidas incluem:
 
 ```text
-OUTPUT\Script.GPK
+School Days / ORIGINAL_82
+82 EE 1D B3 57 E9 2C C2 2F 54 7B 10 4C 9A 75 49
+
+Shiny Days / SHINY_F0
+F0 D0 BC 05 54 AC 68 A9 F1 7C 8E 3D 64 0B F3 AA
 ```
 
-O repacker:
+Também há suporte à variante `ALT_56`, ausência de XOR e codecs zlib/raw-deflate/gzip quando detectáveis.
 
-- usa o GPK original como base estrutural;
-- preserva o prefixo/stub;
-- preserva entradas raw;
-- recompõe apenas entradas lógicas realmente alteradas;
-- mantém nomes e ordem do PIDX;
-- executa pós-validação do GPK antes de substituir uma saída anterior válida.
+## 6. System.GPK / FONTDATA
 
-## 6. Teste
+Fluxo:
 
-Copie o `Script.GPK` gerado para a pasta `Packs` do jogo, após a atualização oficial 1.02.
+```text
+ORIGINAL\System_original.GPK
+SYSTEM\FONTDATA_ENG.DAT
+        ↓
+TOOLS\system_font_patch_v4_school_shiny.py
+        ↓
+OUTPUT\System.GPK
+```
 
-Para verificar se o arquivo instalado é exatamente o da BUILD:
+Esse patcher aceita alteração de tamanho do FONTDATA, reconstrói PIDX/offsets e valida que todos os demais recursos foram preservados byte a byte.
+
+## 7. Teste
+
+Instale somente GPKs derivados da mesma versão/base usada para extração.
+
+Para comparar o arquivo produzido com o instalado:
 
 ```bat
 certutil -hashfile "C:\CAMINHO\OUTPUT\Script.GPK" SHA256
 certutil -hashfile "D:\JOGO\Packs\Script.GPK" SHA256
 ```
 
-Os hashes devem ser iguais.
+Faça o mesmo com `System.GPK` quando aplicável.
