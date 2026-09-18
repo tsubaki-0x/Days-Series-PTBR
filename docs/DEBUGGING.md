@@ -1,134 +1,101 @@
 # Debugging da pipeline
 
-A regra usada durante o projeto é simples:
+Regra principal:
 
 ```text
 não remover uma validação apenas para fazer a BUILD passar
 ```
 
-Quando algo falhar, descubra em qual camada o problema apareceu:
+Isole sempre a camada:
 
 ```text
-XML
-↓
-ORS
-↓
-BUILD
-↓
-GPK
-↓
-arquivo instalado
-↓
-jogo
+XML → ORS → BUILD → GPK → arquivo instalado → jogo
 ```
 
-## XML
+## Pastas/XMLs numerados
 
-Problemas comuns:
+Os scripts atuais não exigem mais `00..05`.
 
-### `mismatched tag`
-
-Indica XML malformado, por exemplo um `<File>` sem fechamento correspondente.
-
-Valide o XML antes de qualquer conversão.
-
-### `PrintText diferente`
-
-A quantidade de `<PrintText>` do XML não corresponde à quantidade de comandos `[PrintText]` do ORS original.
-
-Possíveis causas:
-
-- fala apagada;
-- fala duplicada;
-- estrutura XML quebrada;
-- `<File>` incorreto.
-
-### `SetSELECT diferente`
-
-Mesmo princípio, mas para escolhas.
-
-### IDs inválidos
-
-IDs `PTxxxx` ou `SELxxxx` faltando, duplicados ou fora de ordem indicam que a estrutura da tradução foi alterada.
-
-## ORS
-
-Os ORS usados pela pipeline são tratados como UTF-8 sem BOM e usam TAB como separador de campos.
-
-Não substitua TABs por espaços.
-
-O parser considera o **último `;` da linha** como terminador do comando, permitindo que o texto da fala contenha ponto e vírgula.
-
-## BUILD
-
-`xml2ors_fixed_v4_ptbr_folder.py` cria a BUILD de forma transacional:
+Erros do tipo:
 
 ```text
-BUILD temporária
-↓
-processar tudo
-↓
-validar tudo
-↓
-substituir BUILD anterior
+XML PT-BR correspondente ausente
+Pasta original correspondente ausente
 ```
 
-Se a pré-validação falhar, a BUILD anterior permanece intacta.
+significam que existe um XML numerado sem pasta numerada equivalente ou o contrário.
 
-## GPK
+## Multiline em PrintText
 
-`gpk_repack_v5_robust.py` também usa arquivo temporário e pós-validação.
+Uma quebra de linha real dentro de `PrintText` é convertida para `\n` literal pelo `xml2ors_fixed_v6_dynamic_multiline.py`.
 
-Antes de aceitar a saída, verifique:
+TAB ainda é erro porque é separador estrutural do ORS.
 
-- quantidade de entradas;
-- nomes e ordem do PIDX;
-- conteúdo lógico das entradas DFLT;
-- preservação das entradas raw;
-- prefixo/stub original;
-- footer `STKFile0PIDX` / `STKFile0PACKFILE`.
+## PIDX / XOR
 
-## Dentro do jogo
+Se aparecer:
 
-### Jogo continua em inglês
+```text
+Não foi possível decodificar o PIDX
+```
 
-Verifique se o `Script.GPK` correto foi realmente copiado para `Packs\`.
+use:
 
-### Letras desaparecem
+```bat
+python find_shiny_xor_key.py "<PASTA_JOGO>" "<GPK>"
+```
 
-Verifique a `System.GPK` usada na instalação final do patch.
+O scanner é somente leitura e procura chaves XOR repetitivas de 16 bytes em módulos do jogo.
 
-### Jogo abre e volta para o menu
+Para o Shiny Days usado no projeto, foi validada:
 
-Possíveis causas:
+```text
+F0 D0 BC 05 54 AC 68 A9 F1 7C 8E 3D 64 0B F3 AA
+```
 
-- `Script.GPK` incompatível;
-- jogo sem atualização 1.02;
-- GPK corrompido;
-- estrutura do script alterada.
+## Repack
 
-Restaure o backup e teste novamente.
+`gpk_repack_v7_school_shiny.py` cria arquivo temporário, valida o GPK gerado e só então substitui a saída.
 
-### Save antigo apresenta comportamento estranho
+Verifique:
 
-Faça primeiro o teste com nova partida. Saves antigos podem apontar para estados de script produzidos por outra versão do `Script.GPK`.
+- contagem e ordem das entradas;
+- nomes internos;
+- codec/proteção do PIDX;
+- conteúdo lógico DFLT;
+- preservação raw;
+- prefixo/stub.
 
-## Comparação por SHA-256
+## System / FONTDATA
 
-Nunca conclua que dois arquivos são iguais apenas porque têm o mesmo nome.
+O patcher novo não exige tamanho fixo. Se o FONTDATA crescer, offsets posteriores e PIDX são reconstruídos.
 
-Use:
+A pós-validação exige:
+
+- FONTDATA extraído == arquivo usado;
+- proteção/codec do PIDX preservados;
+- todos os demais recursos byte a byte idênticos.
+
+## Versões do jogo
+
+### School Days HQ
+
+Use a base v1.02.
+
+### Shiny Days
+
+Use a base após aplicar o patch oficial JAST 1.01e. Misturar GPKs de antes/depois do patch invalida o baseline.
+
+O patch 1.01e não corrige o problema de save segundo as notas fornecidas pela JAST; use permissões adequadas na pasta ou execute como Administrador quando necessário.
+
+## Hash
 
 ```bat
 certutil -hashfile "C:\CAMINHO\Script.GPK" SHA256
 certutil -hashfile "D:\JOGO\Packs\Script.GPK" SHA256
 ```
 
-Faça o mesmo para `System.GPK` quando necessário.
-
-## Método de teste recomendado
-
-Durante debugging:
+## Método recomendado
 
 ```text
 1 alteração
@@ -136,5 +103,3 @@ Durante debugging:
 1 repack
 1 teste
 ```
-
-Isso torna a origem de uma regressão muito mais fácil de localizar.
