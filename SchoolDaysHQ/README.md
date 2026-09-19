@@ -1,3 +1,7 @@
+<img width="950" height="600" alt="homebg" src="https://github.com/user-attachments/assets/dc59c0e7-a837-4999-b3fc-0c89e71dfb1e" />
+
+
+
 # School Days HQ — Tradução PT-BR
 
 Tradução brasileira não oficial de **School Days HQ** para PC.
