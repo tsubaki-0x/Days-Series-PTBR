@@ -1,0 +1,1733 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ORSData>
+    <!--
+ SCHOOL DAYS HQ TRANSLATION XML
+
+ TRADUZA SOMENTE:
+ - o texto entre <PrintText>...</PrintText>
+ - os valores sel1 e sel2 de <SetSELECT>
+ - o atributo name de <PrintText> apenas se realmente quiser traduzir
+   nomes genéricos de personagens (ex.: Passenger -> Passageira)
+
+ NÃO ALTERE:
+ - id de PrintText
+ - id de SetSELECT
+ - name de <File>
+ - quantidade de elementos
+ - ordem dos elementos
+
+ Os IDs são usados para validar a tradução antes da BUILD.
+-->
+    <File name="01-00-A00.ENG.ORS">
+        <PrintText id="PT0001" name="Sekai">Hã? Ah...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Sekai, você está bem?</PrintText>
+        <PrintText id="PT0003" name="Sekai">O quarto inteiro está girando... Ugh.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Está ficando doente?</PrintText>
+        <PrintText id="PT0005" name="Sekai">É isso que parece... Estou com calafrios... Uau. Estou pegando fogo.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Hm... Você comeu alguma coisa? Posso fazer um mingau para você, se quiser.</PrintText>
+        <PrintText id="PT0007" name="Sekai">Não, tudo bem. Não estou com fome.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Mesmo sem fome, você precisa comer alguma coisa. Deixa eu usar sua cozinha.</PrintText>
+        <PrintText id="PT0009" name="Sekai">Eu disse que não precisa. Mais importante...</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Hm? Se tem outra coisa que você prefere comer, posso ir comprar.</PrintText>
+        <PrintText id="PT0011" name="Sekai">Não, não é isso que eu quis dizer... Ehehe.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0013" name="Sekai">Tenho um favor para pedir... Você me escuta?</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Claro... O que foi?</PrintText>
+        <PrintText id="PT0015" name="Sekai">Ah, você disse "claro", não disse?! Não vou deixar você voltar atrás! Gah... cof, cof.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Você precisa se acalmar.</PrintText>
+        <PrintText id="PT0017" name="Sekai">Nng... haa, haa... É.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Aff.</PrintText>
+        <PrintText id="PT0019" name="Sekai">Então... eu queria te pedir um favor.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0021" name="Sekai">Bem... É sobre o meu trabalho.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Você ainda não pediu folga? É o restaurante da sua mãe, você devia ter falado com ela antes de ela sair. </PrintText>
+        <PrintText id="PT0023" name="Sekai">Ah, não, isso eu já fiz. Mas tem um problema.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0025" name="Sekai">Agora é alta temporada no restaurante, sabe? Ele fica bem perto da praia e...</PrintText>
+        <PrintText id="PT0026" name="Sekai">Quanto mais perto chegam o festival de verão e o show de fogos, mais clientes aparecem.</PrintText>
+        <PrintText id="PT0027" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0028" name="Sekai">E estamos com pouquíssima gente, então esse é o problema.</PrintText>
+        <PrintText id="PT0029" name="Setsuna">Bom, um problema para você, pelo menos.</PrintText>
+        <PrintText id="PT0030" name="Sekai">Ei, para sua informação, eu sou superútil. Outro dia não quebrei nenhum prato e até me elogiaram por isso.</PrintText>
+        <PrintText id="PT0031" name="Setsuna">Não sei se eu chamaria isso de elogio...</PrintText>
+        <PrintText id="PT0032" name="Sekai">Tanto faz. Enfim, estamos com pouca gente e vai ficar pesado para todo mundo se ninguém me substituir enquanto eu estiver fora.</PrintText>
+        <PrintText id="PT0033" name="Setsuna">Isso realmente parece um problema.</PrintText>
+        <PrintText id="PT0034" name="Sekai">Né?</PrintText>
+        <PrintText id="PT0035" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0036" name="Sekai">Então... eu queria pedir para você fazer isso, Setsuna.</PrintText>
+        <PrintText id="PT0037" name="Setsuna">Como é?</PrintText>
+        <PrintText id="PT0038" name="Sekai">Queria pedir para você me substituir, Setsuna.</PrintText>
+        <PrintText id="PT0039" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0040" name="Sekai">Estou doente e mal consigo me mexer... Vou deixar nas suas mãos.</PrintText>
+        <PrintText id="PT0041" name="Setsuna">...</PrintText>
+        <PrintText id="PT0042" name="Sekai">Ei, Setsuna, vai. Estou te implorando.</PrintText>
+        <PrintText id="PT0043" name="Setsuna">Não quero.</PrintText>
+        <PrintText id="PT0044" name="Sekai">Aaah, assim não vale!</PrintText>
+        <PrintText id="PT0045" name="Setsuna">Eu te falei antes das férias, não falei? Odeio trabalhos de atendimento, tipo garçonete, em que preciso lidar diretamente com as pessoas.</PrintText>
+        <PrintText id="PT0046" name="Sekai">Vai dar tudo certo. Você é a representante da turma, não é, Setsuna? Você lida muito bem com as pessoas.</PrintText>
+        <PrintText id="PT0047" name="Setsuna">Ser representante da turma e ser garçonete não tem nada a ver uma coisa com a outra.</PrintText>
+        <PrintText id="PT0048" name="Sekai">Tem sim.</PrintText>
+        <PrintText id="PT0049" name="Setsuna">Então tá. A partir do segundo semestre, você pode ser a representante da turma, Sekai.</PrintText>
+        <PrintText id="PT0050" name="Sekai">Se você aceitar o trabalho, eu aceito.</PrintText>
+        <PrintText id="PT0051" name="Setsuna">Ah... Mesmo assim, não quero.</PrintText>
+        <PrintText id="PT0052" name="Sekai">Mas por quê?! Sua pão-dura!</PrintText>
+        <PrintText id="PT0053" name="Setsuna">Porque eu odiaria.</PrintText>
+        <PrintText id="PT0054" name="Sekai">Mas é divertido. E você ainda pode usar roupas fofas.</PrintText>
+        <PrintText id="PT0055" name="Setsuna">Os uniformes são bem fofos, mas... não quero usar aquilo na frente de um monte de gente.</PrintText>
+        <PrintText id="PT0056" name="Sekai">Você se acostuma.</PrintText>
+        <PrintText id="PT0057" name="Setsuna">Não consigo forçar um sorriso na frente dos outros.</PrintText>
+        <PrintText id="PT0058" name="Sekai">Bom, até eu tive dificuldade com isso. Mas você se acostuma.</PrintText>
+        <PrintText id="PT0059" name="Setsuna">Acho que você sempre conseguiu fazer isso, Sekai.</PrintText>
+        <PrintText id="PT0060" name="Sekai">Bom, eu acho que você também consegue, Setsuna. Eu acredito em você!</PrintText>
+        <PrintText id="PT0061" name="Setsuna">Mesmo assim, eu não vou fazer!</PrintText>
+        <PrintText id="PT0062" name="Sekai">Resposta errada! Isso vai causar todo tipo de problema para a minha mãe, sabia?! Você não sente que devia ajudá-la?</PrintText>
+        <PrintText id="PT0063" name="Setsuna">Eu fico com pena dela, mas... ainda assim, não.</PrintText>
+        <PrintText id="PT0064" name="Sekai">Mas— ...Ah, já sei! Você sabia que pode comer à vontade o que quiser do cardápio?</PrintText>
+        <PrintText id="PT0065" name="Sekai">Ei, lembra daquele Parfait Radish que comemos juntas da última vez? E também tem montanhas de kiwi e sorvete de baunilha.</PrintText>
+        <PrintText id="PT0066" name="Setsuna">Se continuar comendo desse jeito, você vai engordar, Sekai.</PrintText>
+        <PrintText id="PT0067" name="Sekai">A-Ah. E-Eu não comi tudo.</PrintText>
+        <PrintText id="PT0068" name="Setsuna">Hmm... Pensando bem, seus braços estão ficando um pouquinho...</PrintText>
+        <PrintText id="PT0069" name="Sekai">Nãão, não encosta em mim.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">Pff.</PrintText>
+        <PrintText id="PT0071" name="Sekai">E-Enfim... Hummm... Ah, já sei.</PrintText>
+        <PrintText id="PT0072" name="Setsuna">Nada do que você disser vai me fazer mudar de ideia.</PrintText>
+        <PrintText id="PT0073" name="Sekai">As casas da Nanami e da Hikari ficam por perto, então elas aparecem de vez em quando. E você pode se divertir depois do trabalho.</PrintText>
+        <PrintText id="PT0074" name="Setsuna">Sekai, é porque essa região fica tranquila à noite.</PrintText>
+        <PrintText id="PT0075" name="Sekai">Ah... Bom, é...</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Você ficou doente porque estava ficando acordada até tarde?</PrintText>
+        <PrintText id="PT0077" name="Sekai">Bom...</PrintText>
+        <PrintText id="PT0078" name="Setsuna">Aff... Além disso, dá para se divertir mais se você não estiver trabalhando, não dá?</PrintText>
+        <PrintText id="PT0079" name="Sekai">Aaaah...</PrintText>
+        <PrintText id="PT0080" name="Setsuna">Suspiro...</PrintText>
+        <PrintText id="PT0081" name="Sekai">Aaaaaah...</PrintText>
+        <PrintText id="PT0082" name="Setsuna">Se você terminou, eu vou para casa.</PrintText>
+        <PrintText id="PT0083" name="Sekai">Ah...</PrintText>
+        <PrintText id="PT0084" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0085" name="Sekai">Bom, ahn, eu ouvi isso da Hikari.</PrintText>
+        <PrintText id="PT0086" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0087" name="Sekai">Bom, parece que a casa do Itou também fica por perto.</PrintText>
+        <PrintText id="PT0088" name="Setsuna">Nn—</PrintText>
+        <PrintText id="PT0089" name="Sekai">Tipo, o Itou é aquele que te ajudou na cerimônia de entrada e te mandou uma foto para o celular...</PrintText>
+        <PrintText id="PT0090" name="Setsuna">V-Você lembra disso?</PrintText>
+        <PrintText id="PT0091" name="Sekai">Ele pode aparecer no restaurante.</PrintText>
+        <PrintText id="PT0092" name="Sekai">E, mesmo que não apareça, você pode acabar esbarrando nele no caminho de ida ou de volta. Talvez vocês possam se conhecer melhor.</PrintText>
+        <PrintText id="PT0093" name="Setsuna">Sekai.</PrintText>
+        <PrintText id="PT0094" name="Sekai">Ehehe. Legal, né?</PrintText>
+        <PrintText id="PT0095" name="Setsuna">Sekai, você está se esforçando demais para juntar nós dois. Não é assim.</PrintText>
+        <PrintText id="PT0096" name="Sekai">Eu sei. Só estou dizendo que você pode conhecê-lo melhor.</PrintText>
+        <PrintText id="PT0097" name="Setsuna">Parece que quem já está pensando nele é você, Sekai.</PrintText>
+        <PrintText id="PT0098" name="Sekai">Não estou. Isso tudo é por você, Setsuna.</PrintText>
+        <PrintText id="PT0099" name="Setsuna">Sei não.</PrintText>
+        <PrintText id="PT0100" name="Sekai">Olha, a casa dele fica perto. Você pode ir lá passar um tempo e...</PrintText>
+        <PrintText id="PT0101" name="Setsuna">Não fica. É uma estação inteira de distância.</PrintText>
+        <PrintText id="PT0102" name="Sekai">Hã...?</PrintText>
+        <PrintText id="PT0103" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0104" name="Sekai">Ora, ora.</PrintText>
+        <PrintText id="PT0105" name="Setsuna">......</PrintText>
+        <PrintText id="PT0106" name="Sekai">Então você foi procurar onde fica a casa do Itou.</PrintText>
+        <PrintText id="PT0107" name="Setsuna">Não.</PrintText>
+        <PrintText id="PT0108" name="Sekai">Oh, ho.</PrintText>
+        <PrintText id="PT0109" name="Setsuna">Eu vi no cadastro da turma, só isso.</PrintText>
+        <PrintText id="PT0110" name="Sekai">Hmm? Sei.</PrintText>
+        <PrintText id="PT0111" name="Setsuna">Sekai, não vai tirar conclusões estranhas agora.</PrintText>
+        <PrintText id="PT0112" name="Sekai">Conclusões estranhas, é?</PrintText>
+        <PrintText id="PT0113" name="Setsuna">É, conclusões estranhas.</PrintText>
+        <PrintText id="PT0114" name="Sekai">Bom, se são só "conclusões estranhas", qual é o problema?</PrintText>
+        <PrintText id="PT0115" name="Setsuna">Você está entendendo errado...</PrintText>
+        <PrintText id="PT0116" name="Sekai">Imagino o que a Hikari e as outras diriam.</PrintText>
+        <PrintText id="PT0117" name="Setsuna">Gulp.</PrintText>
+        <PrintText id="PT0118" name="Sekai">Mas eu acredito em você.</PrintText>
+        <PrintText id="PT0119" name="Setsuna">Se você contar para os outros, meio que deixa de importar se acredita em mim ou não.</PrintText>
+        <PrintText id="PT0120" name="Sekai">Sei não... Talvez eu ainda esteja delirando por causa do resfriado.</PrintText>
+        <PrintText id="PT0121" name="Setsuna">......</PrintText>
+        <PrintText id="PT0122" name="Sekai">Então sei lá, posso acabar soltando isso pelo telefone sem querer ou algo assim...</PrintText>
+        <PrintText id="PT0123" name="Setsuna">......</PrintText>
+        <PrintText id="PT0124" name="Sekai">Talvez você, tipo...</PrintText>
+        <PrintText id="PT0125" name="Setsuna">Tá bom.</PrintText>
+        <PrintText id="PT0126" name="Sekai">Hm?</PrintText>
+        <PrintText id="PT0127" name="Setsuna">Eu faço.</PrintText>
+        <PrintText id="PT0128" name="Sekai">Aêê!</PrintText>
+        <PrintText id="PT0129" name="Setsuna">Mas só hoje, entendeu?</PrintText>
+        <PrintText id="PT0130" name="Sekai">Tá.</PrintText>
+        <PrintText id="PT0131" name="Setsuna">É melhor você dormir e melhorar, Sekai. Amanhã eu não vou voltar.</PrintText>
+        <PrintText id="PT0132" name="Sekai">Tá, tá. Vou descansar.</PrintText>
+        <PrintText id="PT0133" name="Setsuna">Bom, é melhor ligarmos para o restaurante.</PrintText>
+        <PrintText id="PT0134" name="Sekai">Ah, não se preocupa com isso.</PrintText>
+        <PrintText id="PT0135" name="Setsuna">Não me preocupar?</PrintText>
+        <PrintText id="PT0136" name="Sekai">Eu falei com a mamãe antes de ela sair.</PrintText>
+        <PrintText id="PT0137" name="Setsuna">...Você quer dizer—</PrintText>
+        <PrintText id="PT0138" name="Sekai">Eheh. Eu sabia que conseguiria te convencer, Setsuna.</PrintText>
+        <PrintText id="PT0139" name="Setsuna">Grr...</PrintText>
+    </File>
+    <File name="01-00-A01.ENG.ORS">
+        <PrintText id="PT0001" name="Sekai">Fuwaa...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Sekai.</PrintText>
+        <PrintText id="PT0003" name="Sekai">Bem-vinda de volta.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Obrigada. Como você está se sentindo?</PrintText>
+        <PrintText id="PT0005" name="Sekai">Ainda bem mal~</PrintText>
+        <PrintText id="PT0006" name="Setsuna">É melhor estar boa amanhã. Eu disse à sua mãe que faria você ir trabalhar amanhã.</PrintText>
+        <PrintText id="PT0007" name="Sekai">Ugh... É, mas...</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Nem pense em dizer que quer faltar ao trabalho de novo.</PrintText>
+        <PrintText id="PT0009" name="Sekai">Não... Ahn, eu fui ao médico.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0011" name="Sekai">É. E ele mandou eu ficar de repouso.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Isso de novo... Se você não gosta do seu trabalho...</PrintText>
+        <PrintText id="PT0013" name="Sekai">Não é isso. Eu gosto do meu trabalho... E quero ir, mas o médico disse que eu não posso.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">...Não é resfriado?</PrintText>
+        <PrintText id="PT0015" name="Sekai">É.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">É algo sério?</PrintText>
+        <PrintText id="PT0017" name="Sekai">É caxumba.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Caxumba?!</PrintText>
+        <PrintText id="PT0019" name="Sekai">É...</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Isso não é uma coisa que só criança pega?</PrintText>
+        <PrintText id="PT0021" name="Sekai">Não. Tem gente que não tomou a vacina, e em algumas pessoas que tomaram ela simplesmente não funciona muito bem.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0023" name="Sekai">É... Então eu não devo sair de casa por um tempo.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É... Isso realmente parece um problema.</PrintText>
+        <PrintText id="PT0025" name="Sekai">Desculpa.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Você não precisa pedir desculpas.</PrintText>
+        <PrintText id="PT0027" name="Sekai">Mas, Setsuna, você odeia fazer o meu trabalho...</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Tudo bem.</PrintText>
+        <PrintText id="PT0029" name="Sekai">Obrigada... Setsuna...</PrintText>
+        <PrintText id="PT0030" name="Setsuna">...Bom, talvez seja uma boa desculpa.</PrintText>
+        <PrintText id="PT0031" name="Sekai">Hã?</PrintText>
+        <PrintText id="PT0032" name="Setsuna">Ah, nada.</PrintText>
+        <PrintText id="PT0033" name="Sekai">Ah, então...</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Hm?</PrintText>
+        <PrintText id="PT0035" name="Sekai">Eu estou contagiosa, então você não devia vir me visitar até eu melhorar.</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Hã... Mas—</PrintText>
+        <PrintText id="PT0037" name="Sekai">Não se preocupa. A mamãe vai deixar um estoque de coisas para mim.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Mas...</PrintText>
+        <PrintText id="PT0039" name="Sekai">E se você pegar de mim, eu...</PrintText>
+        <PrintText id="PT0040" name="Setsuna">Sekai...</PrintText>
+        <PrintText id="PT0041" name="Sekai">Não vou ter mais ninguém para pedir que me substitua, sabe?</PrintText>
+        <PrintText id="PT0042" name="Setsuna">Hmph, então é isso?</PrintText>
+        <PrintText id="PT0043" name="Sekai">É. Ahaha.</PrintText>
+        <PrintText id="PT0044" name="Setsuna">Se você já está bem o bastante para brincar comigo, tenho certeza de que vai melhorar rapidinho.</PrintText>
+        <PrintText id="PT0045" name="Sekai">Vou me esforçar.</PrintText>
+        <PrintText id="PT0046" name="Setsuna">Ei, Sekai.</PrintText>
+        <PrintText id="PT0047" name="Sekai">Hm?</PrintText>
+        <PrintText id="PT0048" name="Setsuna">Ouvi dizer que o Radish é um lugar muito disputado para trabalhar.</PrintText>
+        <PrintText id="PT0049" name="Sekai">Parece que sim.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">Então vocês vão receber outros candidatos. Por que não dão a vaga para um deles?</PrintText>
+        <PrintText id="PT0051" name="Sekai">Hmm...</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Não estou dizendo que não vou fazer, mas talvez tenha alguém mais qualificado...</PrintText>
+        <PrintText id="PT0053" name="Sekai">Mas eu quero que você faça, Setsuna.</PrintText>
+        <PrintText id="PT0054" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0055" name="Sekai">A mamãe realmente está precisando de ajuda agora.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Mas...</PrintText>
+        <PrintText id="PT0057" name="Sekai">O gerente anterior foi transferido de volta para a matriz, então a mamãe acabou de ser promovida a gerente.</PrintText>
+        <PrintText id="PT0058" name="Setsuna">Ah, é mesmo.</PrintText>
+        <PrintText id="PT0059" name="Sekai">E todas as garotas que gostavam do gerente anterior pediram demissão quando ele foi embora.</PrintText>
+        <PrintText id="PT0060" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0061" name="Sekai">Então agora são todas recém-contratadas e está uma loucura.</PrintText>
+        <PrintText id="PT0062" name="Setsuna">...Você também não é tão diferente delas, mas está falando como se fosse uma veterana?</PrintText>
+        <PrintText id="PT0063" name="Sekai">Então, além de criar um novo cardápio, a mamãe precisa assumir o trabalho que a matriz fazia e ainda cuidar da abertura de franquias no exterior.</PrintText>
+        <PrintText id="PT0064" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0065" name="Sekai">E também tem os preparativos para a reforma da loja, reuniões com o coordenador de alimentos e tudo mais...</PrintText>
+        <PrintText id="PT0066" name="Setsuna">É..</PrintText>
+        <PrintText id="PT0067" name="Sekai">Ela só quer contratar pessoas em quem possa confiar, mas... falar é mais fácil do que fazer.</PrintText>
+        <PrintText id="PT0068" name="Setsuna">Mas não é como se eu pudesse fazer alguma coisa...</PrintText>
+        <PrintText id="PT0069" name="Sekai">Não, a mamãe disse que você deixa ela tranquila.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0071" name="Sekai">Então foi por isso que eu quis pedir para você.</PrintText>
+        <PrintText id="PT0072" name="Setsuna">Acho que você me vendeu bem demais.</PrintText>
+        <PrintText id="PT0073" name="Sekai">Ei, Setsuna.</PrintText>
+        <PrintText id="PT0074" name="Setsuna">Hm?</PrintText>
+        <PrintText id="PT0075" name="Sekai">Por favor, cuida da mamãe.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Haa... Tá bom.</PrintText>
+        <PrintText id="PT0077" name="Sekai">Eheh. Essa é a minha Setsuna.</PrintText>
+        <PrintText id="PT0078" name="Setsuna">Bom, vou para casa dormir um pouco para amanhã. Se cuida.</PrintText>
+        <PrintText id="PT0079" name="Sekai">Você consegue.</PrintText>
+        <PrintText id="PT0080" name="Setsuna">Boa noite.</PrintText>
+    </File>
+    <File name="01-00-B01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0002" name="Oruha">Oh? Ela chegou.</PrintText>
+        <PrintText id="PT0003" name="Noan">Oh. Novata à vista.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">P-Prazer em conhecer vocês.</PrintText>
+        <PrintText id="PT0005" name="Noan">Eu sou a Noan. E esta é a Oruha.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Eu sou Kiyoura Se...</PrintText>
+        <PrintText id="PT0007" name="Oruha">...Outra amiga da gerente?</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Hã...?</PrintText>
+        <PrintText id="PT0009" name="Noan">A Sekai é filha da gerente, então a gente estava se perguntando se você também era parente ou algo assim.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">...</PrintText>
+        <PrintText id="PT0011" name="Oruha">Esse trabalho é muito disputado, então é difícil conseguir sem algum tipo de indicação. Você sabia?</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0013" name="Noan">Bom, nós conseguimos ser contratadas pelas nossas habilidades, não por indicação.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">...</PrintText>
+        <PrintText id="PT0015" name="Oruha">Mas...</PrintText>
+        <PrintText id="PT0016" name="Oruha">...Por que você não mostra do que é capaz?</PrintText>
+        <PrintText id="PT0017" name="Noan">Eheh. Estamos com grandes expectativas. Dê o seu melhor.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0019" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0021" name="CustomerA">Ahn... Tem mesa para duas pessoas?</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0023" name="CustomerB">Área para fumantes.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0025" name="CustomerA">Moça?</PrintText>
+        <PrintText id="PT0026" name="Oruha">Ah, podem entrar! Bem-vindos ao Radish!</PrintText>
+        <PrintText id="PT0027" name="CustomerA">Ah, obrigado.</PrintText>
+        <PrintText id="PT0028" name="Oruha">Duas pessoas, área para fumantes? Por aqui!</PrintText>
+        <PrintText id="PT0029" name="CustomerA">Obrigado.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0031" name="Oruha">Ei.</PrintText>
+        <PrintText id="PT0032" name="Setsuna">Ahn... o quê?</PrintText>
+        <PrintText id="PT0033" name="Oruha">Não fica aí parada. Quando entrar um cliente, pelo menos leve até uma mesa.</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Desculpa.</PrintText>
+        <PrintText id="PT0035" name="Oruha">Você decorou a saudação de atendimento?</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0037" name="Oruha">Sabe usar o PDA?</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0039" name="Oruha">Então tá, vou deixar com você! De qualquer forma, não tem ninguém aqui.</PrintText>
+        <PrintText id="PT0040" name="Setsuna">......</PrintText>
+        <PrintText id="PT0041" name="Setsuna">Talvez eu devesse ter recusado mesmo...</PrintText>
+        <PrintText id="PT0042" name="Kokoro">Ahn, com licença.</PrintText>
+        <PrintText id="PT0043" name="Setsuna">Ah, em que posso ajudar?</PrintText>
+        <PrintText id="PT0044" name="Kokoro">Pode trazer mais, por favor?</PrintText>
+        <PrintText id="PT0045" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0046" name="Kokoro">Mais do mesmo.</PrintText>
+        <PrintText id="PT0047" name="Setsuna">Do mesmo...</PrintText>
+        <PrintText id="PT0048" name="Kokoro">Você não lembra? Moça, você está encrencada. Vai, confere a comanda.</PrintText>
+        <PrintText id="PT0049" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">Ahn... A bebida...</PrintText>
+        <PrintText id="PT0051" name="Kokoro">Laranjada.</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0053" name="Kokoro">Ehehe. Por favor e obrigada!</PrintText>
+        <PrintText id="PT0054" name="Setsuna">C-Claro...</PrintText>
+        <PrintText id="PT0055" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Ahn, ah, sim?</PrintText>
+        <PrintText id="PT0057" name="Kokoro">Tá. Agora, pegue duas medidas iguais de A e...</PrintText>
+        <PrintText id="PT0058" name="Makoto's Mom">Posso acrescentar uma coisa ao meu pedido?</PrintText>
+        <PrintText id="PT0059" name="Setsuna">Ah, sim. Vou trazer o cardápio.</PrintText>
+        <PrintText id="PT0060" name="Makoto's Mom">Não precisa. Um parfait para ela, por favor.</PrintText>
+        <PrintText id="PT0061" name="Setsuna">Ah. Sim. Um parfait.</PrintText>
+        <PrintText id="PT0062" name="Setsuna">Hã? Laranjada? Não, espera, era um parfait...</PrintText>
+        <PrintText id="PT0063" name="Itaru">Parfait.</PrintText>
+        <PrintText id="PT0064" name="Setsuna">Wah.</PrintText>
+        <PrintText id="PT0065" name="Makoto's Mom">Ei.</PrintText>
+        <PrintText id="PT0066" name="Itaru">Auu...</PrintText>
+        <PrintText id="PT0067" name="Makoto's Mom">Desculpa.</PrintText>
+        <PrintText id="PT0068" name="Setsuna">Não, tudo bem...</PrintText>
+        <PrintText id="PT0069" name="Makoto's Mom">Pode apressar esse pedido? Tenho um compromisso.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">Ah, claro.</PrintText>
+        <PrintText id="PT0071" name="Itaru">Parfait♪ Parfait♪</PrintText>
+        <PrintText id="PT0072" name="Makoto's Mom">Eu pedi um parfait para você, então se comporte direitinho, tá?</PrintText>
+        <PrintText id="PT0073" name="Itaru">Tá!</PrintText>
+        <PrintText id="PT0074" name="Setsuna">Já lancei o pedido.</PrintText>
+        <PrintText id="PT0075" name="Noan">Ah, ótimo. Bom, já que terminou aqui, fica com o salão.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0077" name="Noan">Aqueles idiotas que tentaram dar em cima da gente devem chegar logo, e eu não quero lidar com eles.</PrintText>
+        <PrintText id="PT0078" name="Setsuna">Eu também não quero lidar com eles...</PrintText>
+        <PrintText id="PT0079" name="Noan">Do que você está falando? Isso vai te ajudar a ficar mais à vontade com os clientes.</PrintText>
+        <PrintText id="PT0080" name="Setsuna">Ah... Entendi.</PrintText>
+        <PrintText id="PT0081" name="Noan">Isso. Só estou pensando no que é melhor para você.</PrintText>
+        <PrintText id="PT0082" name="Setsuna">Ah... Então desculpa. Vou dar o meu melhor.</PrintText>
+        <PrintText id="PT0083" name="Noan">Ahaha. Continue assim.</PrintText>
+        <PrintText id="PT0084" name="Setsuna">Ah... Vou sim.</PrintText>
+        <PrintText id="PT0085" name="Noan">Acho que eles já chegaram.</PrintText>
+        <PrintText id="PT0086" name="Setsuna">Estou indo.</PrintText>
+        <PrintText id="PT0087" name="Noan">Tá bom~</PrintText>
+        <PrintText id="PT0088" name="Oruha">...Para ela ficar mais à vontade, é?</PrintText>
+        <PrintText id="PT0089" name="Noan">Não subestime o poder da sugestão.</PrintText>
+        <PrintText id="PT0090" name="Oruha">Noan, você é bem cruel por trás dessa pose de boazinha...</PrintText>
+        <PrintText id="PT0091" name="Noan">Eheh. É mesmo?</PrintText>
+        <PrintText id="PT0092" name="Setsuna">Ah, olá. Bem-vindo ao Radish.</PrintText>
+        <PrintText id="PT0093" name="Ryuji">Só eu por enquanto, mas meus amigos vão chegar depois, então me arruma uma mesa.</PrintText>
+        <PrintText id="PT0094" name="Setsuna">C-Claro... Um lugar numa mesa, ahn... Desculpa... humm...</PrintText>
+        <PrintText id="PT0095" name="Ryuji">Hã... O que foi com você? É novata?</PrintText>
+        <PrintText id="PT0096" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0097" name="Ryuji">Haha. Legal. Prazer. Você deve estar nervosa.</PrintText>
+        <PrintText id="PT0098" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0099" name="Ryuji">Boa sorte. Ah, parece que tem lugar no terraço. Posso sentar lá fora?</PrintText>
+        <PrintText id="PT0100" name="Ryuji">Ei, você é bonitinha. Quer tomar alguma coisa comigo? Conheço um lugar ótimo.</PrintText>
+        <PrintText id="PT0101" name="Setsuna">N-Não, obrigada... Vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0102" name="Ryuji">Tá. Aliás, qual é o seu nome? Kiyoura... Heh, qual é o seu primeiro nome?</PrintText>
+        <PrintText id="PT0103" name="Setsuna">E-Eu vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0104" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0105" name="Setsuna">Se quer paquerar garotas, faça isso na praia.</PrintText>
+        <PrintText id="PT0106" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0107" name="Setsuna">Ah... Sim.</PrintText>
+        <PrintText id="PT0108" name="Makoto's Mom">Tenho uma pergunta rápida, se não se importar.</PrintText>
+        <PrintText id="PT0109" name="Setsuna">Claro.</PrintText>
+        <PrintText id="PT0110" name="Makoto's Mom">O parfait vem em um combo com suco de laranja?</PrintText>
+        <PrintText id="PT0111" name="Setsuna">Não. O parfait é servido sozinho numa taça de parfait.</PrintText>
+        <PrintText id="PT0112" name="Makoto's Mom">Entendi...</PrintText>
+        <PrintText id="PT0113" name="Setsuna">Ahn... Posso fazer alguma coisa pela senhora?</PrintText>
+        <PrintText id="PT0114" name="Makoto's Mom">Então acho que esse suco de laranja foi um engano?</PrintText>
+        <PrintText id="PT0115" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0116" name="Itaru">Mm... mm...</PrintText>
+        <PrintText id="PT0117" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0118" name="Makoto's Mom">O que eu faço...?</PrintText>
+        <PrintText id="PT0119" name="Setsuna">N-Nada. Não precisa fazer nada. Afinal, o erro foi meu...</PrintText>
+        <PrintText id="PT0120" name="Makoto's Mom">Oh?</PrintText>
+        <PrintText id="PT0121" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0122" name="Makoto's Mom">Bom, então tudo bem. Obrigada.</PrintText>
+        <PrintText id="PT0123" name="Setsuna">Imagina...</PrintText>
+        <PrintText id="PT0124" name="Setsuna">Então isso significa...</PrintText>
+        <PrintText id="PT0125" name="Kokoro">...</PrintText>
+        <PrintText id="PT0126" name="Setsuna">...Desculpa.</PrintText>
+        <PrintText id="PT0127" name="Kokoro">Tudo bem. Eu já enchi a barriga com a água que outra garçonete trouxe.</PrintText>
+        <PrintText id="PT0128" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0129" name="Kokoro">Você está mesmo encrencada, moça.</PrintText>
+        <PrintText id="PT0130" name="Setsuna">D-Desculpa...</PrintText>
+        <PrintText id="PT0131" name="Kokoro">Hmph!</PrintText>
+        <PrintText id="PT0132" name="Setsuna">Muito obrigada.</PrintText>
+        <PrintText id="PT0133" name="Setsuna">Fuu...</PrintText>
+        <PrintText id="PT0134" name="Youko">O que foi?</PrintText>
+        <PrintText id="PT0135" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0136" name="Youko">Você está exausta. Está na cara.</PrintText>
+        <PrintText id="PT0137" name="Setsuna">A Sekai é boa lidando com gente assim, mas eu? Nem tanto...</PrintText>
+        <PrintText id="PT0138" name="Youko">É, acho que sim. Mas eu acho que esse trabalho combina com você, Se-chan.</PrintText>
+        <PrintText id="PT0139" name="Setsuna">Bajulação não vai te levar a lugar nenhum.</PrintText>
+        <PrintText id="PT0140" name="Youko">Hã.</PrintText>
+        <PrintText id="PT0141" name="Setsuna">A Sekai ficou descansando, então já deve conseguir me substituir. Vou fazer ela vir amanhã.</PrintText>
+        <PrintText id="PT0142" name="Youko">Entendi... Que pena.</PrintText>
+        <PrintText id="PT0143" name="Setsuna">Ha.</PrintText>
+        <PrintText id="PT0144" name="Youko">Eu achava que você daria uma boa garçonete, Se-chan.</PrintText>
+        <PrintText id="PT0145" name="Setsuna">Uma boa garçonete...</PrintText>
+        <PrintText id="PT0146" name="Youko">É. Tão boa que poderíamos te chamar de a mais requisitada, a Rainha de Ginza...!</PrintText>
+        <PrintText id="PT0147" name="Setsuna">Acho que esse título não é para garçonetes.</PrintText>
+        <PrintText id="PT0148" name="Youko">Ahaha. É, acho que não.</PrintText>
+        <PrintText id="PT0149" name="Setsuna">Bom... Até que foi divertido.</PrintText>
+        <PrintText id="PT0150" name="Youko">Oh?</PrintText>
+        <PrintText id="PT0151" name="Setsuna">Eu sempre quis usar um uniforme desses. </PrintText>
+        <PrintText id="PT0152" name="Youko">Então venha amanhã também. </PrintText>
+        <PrintText id="PT0153" name="Setsuna">Amanhã eu vou arrastar a Sekai para cá, nem que precise amarrar uma corda no pescoço dela.</PrintText>
+        <PrintText id="PT0154" name="Youko">Ahaha.</PrintText>
+        <PrintText id="PT0155" name="Setsuna">Bom... Já está quase na hora de fechar.</PrintText>
+        <PrintText id="PT0156" name="Youko">Ah. Bom trabalho. Obrigada.</PrintText>
+        <PrintText id="PT0157" name="Setsuna">Obrigada.</PrintText>
+    </File>
+    <File name="01-00-C00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Então tá...</PrintText>
+    </File>
+    <File name="01-00-D00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">......</PrintText>
+        <PrintText id="PT0002" name="Sekai">Bom, parece que a casa do Itou também fica por perto.</PrintText>
+        <PrintText id="PT0003" name="Setsuna">Nn-</PrintText>
+        <PrintText id="PT0004" name="Sekai">Tipo, o Itou é aquele que te ajudou na cerimônia de entrada e te mandou uma foto para o celular...</PrintText>
+        <PrintText id="PT0005" name="Setsuna">V-Você lembra disso?</PrintText>
+        <PrintText id="PT0006" name="Sekai">Ele pode aparecer no restaurante.</PrintText>
+        <PrintText id="PT0007" name="Sekai">E, mesmo que não apareça, você pode acabar esbarrando nele no caminho de ida ou de volta. Talvez vocês possam se conhecer melhor.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">...</PrintText>
+    </File>
+    <File name="01-00-D01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Hm...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">...</PrintText>
+        <PrintText id="PT0003" name="Setsuna">...Não tem como ele estar aqui.</PrintText>
+        <PrintText id="PT0004" name="Itaru">Kyaha!</PrintText>
+        <PrintText id="PT0005" name="Itaru">Anda logo, Makoto... ah.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Hã? Ah. Daquela vez à tarde...</PrintText>
+        <PrintText id="PT0007" name="Itaru">Ehehe... Parfait...</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Hã...? Hã...?</PrintText>
+        <PrintText id="PT0009" name="Makoto">Foi mal por isso. Itaru, o que você está... hã?</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Não pode ser...</PrintText>
+        <PrintText id="PT0011" name="Makoto">Kiyoura?</PrintText>
+        <PrintText id="PT0012" name="Setsuna">...</PrintText>
+        <PrintText id="PT0013" name="Makoto">...</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Itou...</PrintText>
+    </File>
+    <File name="01-00-D02.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Ela é minha irmãzinha.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Ela é adorável.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Né? Haha.</PrintText>
+    </File>
+    <File name="01-00-D03.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Ela é minha namorada.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Uau...</PrintText>
+        <PrintText id="PT0003" name="Makoto">Brincadeira. Ela é minha irmãzinha.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">...</PrintText>
+        <PrintText id="PT0005" name="Makoto">Ei, desta vez eu estou falando sério!</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Hmph.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Ugh...</PrintText>
+    </File>
+    <File name="01-00-D04.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Ela é minha...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">S-Sua...</PrintText>
+        <PrintText id="PT0003" name="Makoto">Minha...</PrintText>
+        <SetSELECT id="SEL0001" sel1="Minha preciosa filha." sel2="NULL"/>
+    </File>
+    <File name="01-00-D05.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Ela é minha filha.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Eu ainda era bem jovem quando ela nasceu... Mas cuidei dela com todo carinho desde então...</PrintText>
+        <PrintText id="PT0004" name="Setsuna">E-Entendi...</PrintText>
+        <PrintText id="PT0005" name="Makoto">É.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Ahn... Então, a mãe da Itaru é...</PrintText>
+        <PrintText id="PT0007" name="Makoto">Ah, bom, sobre isso...</PrintText>
+        <SetSELECT id="SEL0001" sel1="Você é a mãe dela" sel2="NULL"/>
+    </File>
+    <File name="01-00-D06.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Ela é o meu tesouro.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0003" name="Itaru">Makoto.</PrintText>
+        <PrintText id="PT0004" name="Makoto">O que foi, Itaru?</PrintText>
+        <PrintText id="PT0005" name="Itaru">Eu sou o seu tesouro, irmão?</PrintText>
+        <PrintText id="PT0006" name="Makoto">Isso. Você é preciosa para mim e tão fofa que chega a doer.</PrintText>
+        <PrintText id="PT0007" name="Itaru">Ehehe.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Você realmente mima muito a sua irmãzinha, hein?</PrintText>
+        <PrintText id="PT0009" name="Makoto">Hmph. Eu ainda não disse que ela era minha irmã.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Mas ela te chamou de "irmão".</PrintText>
+        <PrintText id="PT0011" name="Makoto">Guh...</PrintText>
+        <PrintText id="PT0012" name="Setsuna">...</PrintText>
+        <PrintText id="PT0013" name="Makoto">Bom, tanto faz.</PrintText>
+    </File>
+    <File name="01-00-D07.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Tá bom, se você quer manter segredo, eu não vou perguntar.</PrintText>
+        <PrintText id="PT0003" name="Makoto">S-Sério?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não vou contar para nenhuma das garotas da nossa turma que você anda importunando uma menininha, Itou.</PrintText>
+        <PrintText id="PT0005" name="Makoto">Claro que não! Ela é minha irmãzinha!</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Heh. Então tá.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Ugh...</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não consegui pensar em nada engraçado para dizer.</PrintText>
+        <PrintText id="PT0009" name="Makoto">Ah, cala a boca.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Hehe.</PrintText>
+        <PrintText id="PT0011" name="Makoto">Haha.</PrintText>
+    </File>
+    <File name="01-00-D08.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Você é a mãe dela.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Eu nunca tive filhos.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Droga. Como você descobriu?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não é óbvio?</PrintText>
+        <PrintText id="PT0005" name="Makoto">Tsc. Você não sabe levar uma piada?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Heh.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Haha.</PrintText>
+    </File>
+    <File name="01-00-D10.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Ahn, se você não consegue pensar em nada bom para dizer, acho melhor não fazer esse tipo de piada.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Ugh, cala a boca.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">E quem seria idiota o bastante para engravidar de você?</PrintText>
+        <PrintText id="PT0005" name="Makoto">Olha quem fala.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Bom, é verdade.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Olha. Neste verão, as garotas da praia são minhas cativas. Não seria exagero dizer que todas são minhas esposas.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Itou, você esqueceu uma coisa importante.</PrintText>
+        <PrintText id="PT0009" name="Makoto">O quê?</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Humanos não são como peixes, sabia? Você não engravida garotas só espirrando coisas nelas.</PrintText>
+        <PrintText id="PT0011" name="Makoto">Pff. C-Como se eu fosse fazer uma coisa dessas!</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Sério? Que estranho.</PrintText>
+        <PrintText id="PT0013" name="Makoto">Claro que eu não faria! Que tipo de pessoa faria isso?! Você poderia ser preso!</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Que pena. Pensa em como ficaria mais silencioso no fim das férias de verão com apenas um esforço seu.</PrintText>
+        <PrintText id="PT0015" name="Makoto">Ahn. Você está dizendo que ficaria mais silencioso sem mim?</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Heh.</PrintText>
+        <PrintText id="PT0017" name="Makoto">Droga.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">...</PrintText>
+        <PrintText id="PT0019" name="Makoto">...Haha.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Heh.</PrintText>
+        <PrintText id="PT0021" name="Makoto">O quê? Sabe, é surpreendentemente difícil pensar em respostas para você.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Não acho.</PrintText>
+        <PrintText id="PT0023" name="Makoto">Parece que a impressão que eu tinha de você na escola estava um pouco errada.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ah, é mesmo?</PrintText>
+        <PrintText id="PT0025" name="Makoto">É. Mas isso é uma coisa boa.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">...Mm.</PrintText>
+    </File>
+    <File name="01-00-D11.ENG.ORS">
+        <PrintText id="PT0001" name="Itaru">Makoto...</PrintText>
+        <PrintText id="PT0002" name="Makoto">O que foi, Itaru?</PrintText>
+        <PrintText id="PT0003" name="Itaru">Minha barriga está roncando...</PrintText>
+        <PrintText id="PT0004" name="Makoto">Com fome?</PrintText>
+        <PrintText id="PT0005" name="Itaru">É.</PrintText>
+        <PrintText id="PT0006" name="Makoto">Tá.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Bom, Kiyoura, é melhor a gente ir.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Tá bom, tchau.</PrintText>
+        <PrintText id="PT0009" name="Makoto">Ah, é verdade.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Hã...?</PrintText>
+        <PrintText id="PT0011" name="Makoto">Eu costumo ficar por esta região durante as férias de verão. Se estiver livre, aparece para a gente passar um tempo junto.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0013" name="Makoto">Você costuma sair do trabalho mais ou menos neste horário? Eu geralmente fico bem por perto.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">...É.</PrintText>
+        <PrintText id="PT0015" name="Makoto">Até mais. Cuidado no caminho para casa!</PrintText>
+        <PrintText id="PT0016" name="Setsuna">...</PrintText>
+        <PrintText id="PT0017" name="Setsuna">...</PrintText>
+    </File>
+    <File name="01-00-D12.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Uau, que coincidência. Você mora por aqui?</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Não.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Ah, é. Você mora em Motehara, não é?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0005" name="Makoto">Hã? Estou errado?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">N-Não. A gente já se encontrou antes, mas... como você sabia?</PrintText>
+        <PrintText id="PT0007" name="Makoto">Você falou isso quando se apresentou para a turma.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">É, mas...</PrintText>
+        <PrintText id="PT0009" name="Makoto">Eu só meio que lembrei. Conversei com você no primeiro dia. A gente discutiu sobre se você estava chorando ou não.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0011" name="Makoto">Eu normalmente nem lembro o nome das pessoas das minhas turmas, mas você me causou uma impressão forte.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">S-Sério...</PrintText>
+        <PrintText id="PT0013" name="Makoto">Então, o que você está fazendo aqui? Ah, veio dar um mergulho no mar, talvez?</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0015" name="Makoto">Então...</PrintText>
+        <PrintText id="PT0016" name="Setsuna">...Eu tenho um trabalho.</PrintText>
+        <PrintText id="PT0017" name="Makoto">Um trabalho?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0019" name="Makoto">Hã. Bom, acho que é bem normal pegar um trabalho temporário no verão. Você trabalha numa casa de praia ou algo assim?</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Claro que não.</PrintText>
+        <PrintText id="PT0021" name="Makoto">Entendi. Eu também queria pegar um trabalho de verão.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Eu poderia te apresentar, se quiser.</PrintText>
+        <PrintText id="PT0023" name="Makoto">Ahaha. Não precisa. Eu queria, mas não posso... Talvez ano que vem.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Por quê?</PrintText>
+        <PrintText id="PT0025" name="Makoto">Por causa dela.</PrintText>
+        <PrintText id="PT0026" name="Itaru">Makoto?</PrintText>
+        <PrintText id="PT0027" name="Makoto">Eu prometi que ia brincar com ela neste verão.</PrintText>
+        <PrintText id="PT0028" name="Itaru">Isso.</PrintText>
+        <PrintText id="PT0029" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0030" name="Makoto">Ah, ela é minha...</PrintText>
+        <SetSELECT id="SEL0001" sel1="Irmã" sel2="Namorada"/>
+    </File>
+    <File name="01-00-E00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">...</PrintText>
+        <PrintText id="PT0002" name="Makoto">Você é a Kiyoura, não é?</PrintText>
+    </File>
+    <File name="01-00-E01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">...Eu não sabia que você gostava de garotas tão novinhas.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Haha...</PrintText>
+    </File>
+    <File name="01-00-E02.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">É.</PrintText>
+    </File>
+    <File name="01-00-OP1.ENG.ORS"/>
+    <File name="01-00-OP2.ENG.ORS"/>
+    <File name="01-00-Z00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">...Ugh...</PrintText>
+        <PrintText id="PT0002" name="Makoto">Ei, não chora.</PrintText>
+        <PrintText id="PT0003" name="Setsuna">Fung... fung...</PrintText>
+        <PrintText id="PT0004" name="Makoto">Você tem um lenço?</PrintText>
+        <PrintText id="PT0005" name="Setsuna">...Tenho.</PrintText>
+        <PrintText id="PT0006" name="Makoto">Você sempre faz essa pose de durona, mas... não é preciso muito para te fazer chorar.</PrintText>
+        <PrintText id="PT0007" name="Setsuna">...</PrintText>
+        <PrintText id="PT0008" name="Makoto">Então, ahn... era Kiyoura, certo?</PrintText>
+        <PrintText id="PT0009" name="Setsuna">...</PrintText>
+        <PrintText id="PT0010" name="Makoto">Tá. Se eles voltarem, é só me chamar e eu vejo o que posso fazer.</PrintText>
+        <PrintText id="PT0011" name="Setsuna">...</PrintText>
+        <PrintText id="PT0012" name="Makoto">Então não se preocupa.</PrintText>
+        <PrintText id="PT0013" name="Setsuna">...Não me preocupar?</PrintText>
+        <PrintText id="PT0014" name="Makoto">É. Só deixa comigo.</PrintText>
+        <PrintText id="PT0015" name="Setsuna">...</PrintText>
+        <PrintText id="PT0016" name="Makoto">Eu conheço eles, então devem me ouvir...</PrintText>
+        <PrintText id="PT0017" name="Setsuna">Eles não vão.</PrintText>
+        <PrintText id="PT0018" name="Makoto">Hã?</PrintText>
+        <PrintText id="PT0019" name="Setsuna">Eu nem te conheço, mas—</PrintText>
+        <PrintText id="PT0020" name="Makoto">Ah, é verdade, eu sou Itou.</PrintText>
+        <PrintText id="PT0021" name="Setsuna">...Enfim.</PrintText>
+        <PrintText id="PT0022" name="Makoto">Makoto é o meu primeiro nome.</PrintText>
+        <PrintText id="PT0023" name="Sekai">Bom dia, Setsuna.</PrintText>
+        <PrintText id="PT0024" name="Mai">Oh, você acordou?</PrintText>
+        <PrintText id="PT0025" name="Hikari">Eek!!</PrintText>
+        <PrintText id="PT0026" name="Hikari">Itou!! C-C-Como você ousa! Quem te deu permissão para seguir a gente até aqui?!</PrintText>
+        <PrintText id="PT0027" name="Otome">...</PrintText>
+        <PrintText id="PT0028" name="Otome">Ah! Inori?</PrintText>
+        <PrintText id="PT0029" name="Inori">Hmph, você parece bem animada. Precisamos conversar.</PrintText>
+        <PrintText id="PT0030" name="Principal">Hoje termina o primeiro semestre e, finalmente, começam as férias de verão de vocês.</PrintText>
+        <PrintText id="PT0031" name="Principal">A rotina diária de vocês pode mudar um pouco, mas aproveitem este momento para refletir sobre o que fizeram no primeiro semestre e aprender com isso.</PrintText>
+        <PrintText id="PT0032" name="Principal">E, por favor, tomem cuidado para permanecer seguros e saudáveis enquanto aproveitam as férias.</PrintText>
+    </File>
+    <File name="01-I0-A00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0002" name="Oruha">Oh? Ela chegou.</PrintText>
+        <PrintText id="PT0003" name="Noan">Oh. Novata à vista.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">P-Prazer em conhecer vocês.</PrintText>
+        <PrintText id="PT0005" name="Noan">Eu sou a Noan. E esta é a Oruha.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Eu sou Kiyoura. Set...</PrintText>
+        <PrintText id="PT0007" name="Oruha">Esse trabalho é muito disputado, então é difícil conseguir sem algum tipo de indicação. Você sabia?</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0009" name="Oruha">Você decorou a saudação de atendimento?</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0011" name="Oruha">Sabe usar o PDA?</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0013" name="Oruha">Então tá, vou deixar com você! De qualquer forma, não tem ninguém aqui.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">... </PrintText>
+        <PrintText id="PT0015" name="Setsuna">Talvez eu devesse ter recusado mesmo...</PrintText>
+        <PrintText id="PT0016" name="Kokoro">Ahn, com licença.</PrintText>
+        <PrintText id="PT0017" name="Setsuna">Ah, em que posso ajudar?</PrintText>
+        <PrintText id="PT0018" name="Kokoro">Pode trazer mais, por favor?</PrintText>
+        <PrintText id="PT0019" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0020" name="Kokoro">Mais do mesmo.</PrintText>
+        <PrintText id="PT0021" name="Setsuna">Do mesmo...</PrintText>
+        <PrintText id="PT0022" name="Kokoro">Você não lembra? Moça, você está encrencada. Vai, confere a comanda.</PrintText>
+        <PrintText id="PT0023" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ahn... A bebida...</PrintText>
+        <PrintText id="PT0025" name="Kokoro">Laranjada.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0027" name="Kokoro">Ehehe. Por favor e obrigada!</PrintText>
+        <PrintText id="PT0028" name="Setsuna">C-Claro...</PrintText>
+        <PrintText id="PT0029" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Ahn, ah, sim?</PrintText>
+        <PrintText id="PT0031" name="Kokoro">Tá. Agora, pegue duas medidas iguais de A e...</PrintText>
+        <PrintText id="PT0032" name="Makoto's Mom">Posso acrescentar uma coisa ao meu pedido?</PrintText>
+        <PrintText id="PT0033" name="Setsuna">Ah, sim. Vou trazer o cardápio.</PrintText>
+        <PrintText id="PT0034" name="Makoto's Mom">Não precisa. Um parfait para ela, por favor.</PrintText>
+        <PrintText id="PT0035" name="Setsuna">Ah. Sim. Um parfait.</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Hã? Laranjada? Não, espera, era um parfait...</PrintText>
+        <PrintText id="PT0037" name="Itaru">Parfait.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Wah.</PrintText>
+        <PrintText id="PT0039" name="Makoto's Mom">Ei.</PrintText>
+        <PrintText id="PT0040" name="Itaru">Auu...</PrintText>
+        <PrintText id="PT0041" name="Makoto's Mom">Desculpa.</PrintText>
+        <PrintText id="PT0042" name="Setsuna">Não, tudo bem...</PrintText>
+        <PrintText id="PT0043" name="Makoto's Mom">Pode apressar esse pedido? Tenho um compromisso.</PrintText>
+        <PrintText id="PT0044" name="Setsuna">Ah, claro.</PrintText>
+        <PrintText id="PT0045" name="Itaru">Parfait♪ Parfait♪</PrintText>
+        <PrintText id="PT0046" name="Makoto's Mom">Eu pedi um parfait para você, então se comporte direitinho, tá?</PrintText>
+        <PrintText id="PT0047" name="Itaru">Tá!</PrintText>
+        <PrintText id="PT0048" name="Setsuna">Já lancei o pedido.</PrintText>
+        <PrintText id="PT0049" name="Noan">Ah, ótimo. Bom, já que terminou aqui, fica com o salão.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0051" name="Noan">Aqueles idiotas que tentaram dar em cima da gente devem chegar logo, e eu não quero lidar com eles.</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Eu também não quero lidar com eles...</PrintText>
+        <PrintText id="PT0053" name="Noan">Do que você está falando? Isso vai te ajudar a ficar mais à vontade com os clientes.</PrintText>
+        <PrintText id="PT0054" name="Setsuna">Ah... Entendi.</PrintText>
+        <PrintText id="PT0055" name="Noan">Ehehe. Continue assim.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Ah... Vou sim.</PrintText>
+        <PrintText id="PT0057" name="Noan">Acho que eles já chegaram.</PrintText>
+        <PrintText id="PT0058" name="Setsuna">Estou indo.</PrintText>
+        <PrintText id="PT0059" name="Noan">Tá bom~</PrintText>
+        <PrintText id="PT0060" name="Oruha">...Para ela ficar mais à vontade, é?</PrintText>
+        <PrintText id="PT0061" name="Noan">Não subestime o poder da sugestão.</PrintText>
+        <PrintText id="PT0062" name="Oruha">Noan, você é bem cruel por trás dessa pose de boazinha...</PrintText>
+        <PrintText id="PT0063" name="Noan">Eheh. É mesmo?</PrintText>
+        <PrintText id="PT0064" name="Setsuna">Ah, olá. Bem-vindo ao Radish.</PrintText>
+        <PrintText id="PT0065" name="Ryuji">Só eu por enquanto, mas meus amigos vão chegar depois, então me arruma uma mesa.</PrintText>
+        <PrintText id="PT0066" name="Setsuna">C-Claro... Um lugar numa mesa, ahn... Desculpa... humm...</PrintText>
+        <PrintText id="PT0067" name="Ryuji">Hã... O que foi com você? É novata?</PrintText>
+        <PrintText id="PT0068" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0069" name="Ryuji">Haha. Legal. Prazer. Você deve estar nervosa.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0071" name="Ryuji">Boa sorte. Ah, parece que tem lugar no terraço. Posso sentar lá fora?</PrintText>
+        <PrintText id="PT0072" name="Ryuji">Ei, você é bonitinha. Quer tomar alguma coisa comigo? Conheço um lugar ótimo.</PrintText>
+        <PrintText id="PT0073" name="Setsuna">N-Não, obrigada... Vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0074" name="Ryuji">Tá. Aliás, qual é o seu nome? Kiyoura... Heh, qual é o seu primeiro nome?</PrintText>
+        <PrintText id="PT0075" name="Setsuna">E-Eu vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0077" name="Setsuna">Se quer paquerar garotas, faça isso na praia.</PrintText>
+        <PrintText id="PT0078" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0079" name="Setsuna">Ah... Sim.</PrintText>
+        <PrintText id="PT0080" name="Makoto's Mom">Tenho uma pergunta rápida, se não se importar.</PrintText>
+        <PrintText id="PT0081" name="Setsuna">Claro.</PrintText>
+        <PrintText id="PT0082" name="Makoto's Mom">O parfait vem em um combo com suco de laranja?</PrintText>
+        <PrintText id="PT0083" name="Setsuna">Não. O parfait é servido sozinho numa taça de parfait.</PrintText>
+        <PrintText id="PT0084" name="Makoto's Mom">Entendi...</PrintText>
+        <PrintText id="PT0085" name="Setsuna">Ahn... Posso fazer alguma coisa pela senhora?</PrintText>
+        <PrintText id="PT0086" name="Makoto's Mom">Então acho que esse suco de laranja foi um engano?</PrintText>
+        <PrintText id="PT0087" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0088" name="Itaru">Mm... mm...</PrintText>
+        <PrintText id="PT0089" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0090" name="Makoto's Mom">O que eu faço...?</PrintText>
+        <PrintText id="PT0091" name="Setsuna">N-Nada. Não precisa fazer nada. Afinal, o erro foi meu...</PrintText>
+        <PrintText id="PT0092" name="Makoto's Mom">Oh?</PrintText>
+        <PrintText id="PT0093" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0094" name="Makoto's Mom">Bom, então tudo bem. Obrigada.</PrintText>
+        <PrintText id="PT0095" name="Setsuna">Imagina...</PrintText>
+        <PrintText id="PT0096" name="Setsuna">Então isso significa...</PrintText>
+        <PrintText id="PT0097" name="Kokoro">...</PrintText>
+        <PrintText id="PT0098" name="Setsuna">...Desculpa.</PrintText>
+        <PrintText id="PT0099" name="Kokoro">Tudo bem. Eu já enchi a barriga com a água que outra garçonete trouxe.</PrintText>
+        <PrintText id="PT0100" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0101" name="Kokoro">Você está mesmo encrencada, moça.</PrintText>
+        <PrintText id="PT0102" name="Setsuna">D-Desculpa...</PrintText>
+        <PrintText id="PT0103" name="Kokoro">Hmph!</PrintText>
+        <PrintText id="PT0104" name="Oruha">Kiyoura.</PrintText>
+        <PrintText id="PT0105" name="Setsuna">Ahn.</PrintText>
+        <PrintText id="PT0106" name="Noan">Bom, acho que não tem muito o que fazer.</PrintText>
+        <PrintText id="PT0107" name="Setsuna">Desculpa...</PrintText>
+        <PrintText id="PT0108" name="Oruha">Noan.</PrintText>
+        <PrintText id="PT0109" name="Noan">Acho que você ainda não está acostumada a trabalhar no salão.</PrintText>
+        <PrintText id="PT0110" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0111" name="Oruha">Então...</PrintText>
+        <PrintText id="PT0112" name="Noan">Então, você pode ir limpar a frente do restaurante e depois voltar?</PrintText>
+        <PrintText id="PT0113" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0114" name="Noan">A frente fica bem movimentada a esta hora. E algumas pessoas sem educação jogam lixo e sujam a entrada da loja.</PrintText>
+        <PrintText id="PT0115" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0116" name="Noan">Acho que você dá conta disso.</PrintText>
+        <PrintText id="PT0117" name="Setsuna">Tá. Vou fazer isso.</PrintText>
+        <PrintText id="PT0118" name="Oruha">Noan, você não está pegando leve demais com ela?</PrintText>
+        <PrintText id="PT0119" name="Noan">Acho que não.</PrintText>
+        <PrintText id="PT0120" name="Oruha">É mesmo?</PrintText>
+    </File>
+    <File name="01-I0-A01.ENG.ORS">
+        <PrintText id="PT0001" name="Oruha">Bem-vin— Kiyoura?!</PrintText>
+        <PrintText id="PT0002" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0003" name="Oruha">Terminou de limpar?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não... Mas é impossível.</PrintText>
+        <PrintText id="PT0005" name="Oruha">O quê?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Tem carros demais e todo mundo fica olhando...</PrintText>
+        <PrintText id="PT0007" name="Oruha">Ah. Então era disso que a Noan estava falando.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0009" name="Oruha">Ah, nada.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Vou só trocar de roupa.</PrintText>
+        <PrintText id="PT0011" name="Oruha">O quê? Não pode.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">O quê?!</PrintText>
+        <PrintText id="PT0013" name="Oruha">Quando você limpa usando o nosso uniforme, isso também serve de propaganda para a loja.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0015" name="Oruha">Até quem passa de carro pode ficar com vontade de parar aqui da próxima vez.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">É, mas...</PrintText>
+        <PrintText id="PT0017" name="Oruha">Isso já aconteceu antes, sabia?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">..Tá bom.</PrintText>
+        <PrintText id="PT0019" name="Oruha">Agora vai lá fazer a sua limpeza e propaganda como uma boa garota.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Uuh... Tá bom.</PrintText>
+        <PrintText id="PT0021" name="Oruha">Ah, e não esquece de molhar a calçada quando terminar.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Tá.</PrintText>
+    </File>
+    <File name="01-I0-A02.ENG.ORS">
+        <PrintText id="PT0001" name="Noan">Kiyoura... O que aconteceu ali?</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Ahn... Houve um pequeno acidente...</PrintText>
+        <PrintText id="PT0003" name="Noan">Acidente?! Temos que chamar a polícia!</PrintText>
+        <PrintText id="PT0004" name="Setsuna">N-Não! É que—</PrintText>
+        <PrintText id="PT0005" name="Youko">O que houve?</PrintText>
+        <PrintText id="PT0006" name="Noan">Ah, Srta. Yoko. Temos um caso! Um assassinato!</PrintText>
+        <PrintText id="PT0007" name="Youko">O quêê?!</PrintText>
+        <PrintText id="PT0008" name="Noan">E a culpada é a Kiyoura!</PrintText>
+        <PrintText id="PT0009" name="Setsuna">Gyah! A-Ahn, não foi isso que eu quis dizer! Foi só um acidente!</PrintText>
+        <PrintText id="PT0010" name="Youko">Então foi você mesmo que fez isso, Se-chan?!</PrintText>
+        <PrintText id="PT0011" name="Setsuna">Uuh... Tem mais coisa nisso...</PrintText>
+        <PrintText id="PT0012" name="Youko">Ela está... morta?</PrintText>
+        <PrintText id="PT0013" name="Setsuna">Acho que não...</PrintText>
+        <PrintText id="PT0014" name="Inori">Uuh...</PrintText>
+        <PrintText id="PT0015" name="Youko">Ah.</PrintText>
+        <PrintText id="PT0016" name="Noan">Ela está viva.</PrintText>
+        <PrintText id="PT0017" name="Youko">Agora vamos fazer um curativo nela.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0019" name="Noan">Vou voltar.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Auu...</PrintText>
+        <PrintText id="PT0021" name="Youko">Você também, Se-chan.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Hã... Mas...</PrintText>
+        <PrintText id="PT0023" name="Youko">Eu vou cuidar dela.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É, mas... a culpa foi minha, então...</PrintText>
+        <PrintText id="PT0025" name="Youko">Se for algo sério, vamos ter que chamar uma ambulância e, mesmo que não seja, como gerente, eu preciso pedir desculpas a ela.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">...Tá bom.</PrintText>
+        <PrintText id="PT0027" name="Youko">Então deixa comigo.</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Tá.</PrintText>
+    </File>
+    <File name="01-I0-A03.ENG.ORS">
+        <PrintText id="PT0001" name="Oruha">Ah, olha a assassina.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">N-Não!</PrintText>
+        <PrintText id="PT0003" name="Oruha">Então armaram para você?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não armaram para mim... foi um mal-entendido. Não, um acidente.</PrintText>
+        <PrintText id="PT0005" name="Oruha">Bom, você vai ter que trabalhar duro para limpar o seu nome.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">O que é isso...?</PrintText>
+        <PrintText id="PT0007" name="Oruha">A mesa nove é toda sua. Vou fazer uma pausa.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">...Tá bom.</PrintText>
+    </File>
+    <File name="01-I0-A04.ENG.ORS">
+        <PrintText id="PT0001" name="Youko">Bom.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0003" name="Youko">Fica bem em você, Se-chan.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Fica? Ahn... e isto aqui?</PrintText>
+        <PrintText id="PT0005" name="Youko">O que tem de errado?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Meu peito está... muito exposto.</PrintText>
+        <PrintText id="PT0007" name="Youko">É fofo.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não, pode até ser fofo, mas...</PrintText>
+        <PrintText id="PT0009" name="Youko">Fica bem em você.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Não, mas o meu peito não preenche direito...</PrintText>
+        <PrintText id="PT0011" name="Youko">Então a gente devia colocar enchimento? Acho que tínhamos alguns bojos guardados no estoque...</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Não. Está bom assim.</PrintText>
+        <PrintText id="PT0013" name="Youko">Ufufu. Obrigada mesmo assim. A Sekai deve ter insistido bastante.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0015" name="Youko">Se fosse tão fácil te convencer, tenho certeza de que você estaria trabalhando aqui desde o começo das férias de verão.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0017" name="Youko">Ou você estava ajudando sua mãe?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Não... Eu só não gosto muito de trabalhos de verão.</PrintText>
+        <PrintText id="PT0019" name="Youko">Entendi. Desculpa então.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Tudo bem. Eu já decidi fazer isso.</PrintText>
+        <PrintText id="PT0021" name="Youko">Ufufu. Bom, obrigada.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Uuh...</PrintText>
+    </File>
+    <File name="01-I0-A05.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Muito obrigada.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Fuu...</PrintText>
+        <PrintText id="PT0003" name="Oruha">Kiyoura, já está quase na hora de fechar.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Hã? Não está um pouco cedo demais para isso?</PrintText>
+        <PrintText id="PT0005" name="Noan">Ah, tudo bem. A Srta. Yoko nem está aqui agora mesmo.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Ah... Ela está no hospital, não é?</PrintText>
+        <PrintText id="PT0007" name="Noan">Sei lá. Aquela garota também sumiu, então talvez.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0009" name="Oruha">Afinal, eles também têm necrotério.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">O quê—!</PrintText>
+        <PrintText id="PT0011" name="Noan">Oruha, isso passou dos limites. Não se preocupa, ela estava acordada e conversando com a Srta. Yoko mais cedo.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Sobre o que elas estavam conversando?</PrintText>
+        <PrintText id="PT0013" name="Noan">Sei lá. Por que você não pergunta para a Srta. Yoko amanhã?</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Eu só vou ficar aqui hoje...</PrintText>
+        <PrintText id="PT0015" name="Noan">Oh? Sério?</PrintText>
+        <PrintText id="PT0016" name="Setsuna">A Sekai volta a partir de amanhã.</PrintText>
+        <PrintText id="PT0017" name="Noan">Hmm, sério?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0019" name="Oruha">Bom, tenho certeza de que a Srta. Yoko vai dar um jeito nisso para você.</PrintText>
+        <PrintText id="PT0020" name="Noan">Enterrar as provas!</PrintText>
+        <PrintText id="PT0021" name="Oruha">Uwah.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Haha. É, sei.</PrintText>
+        <PrintText id="PT0023" name="Noan">Acho que já devíamos ir para casa.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0025" name="Oruha">Hã?</PrintText>
+        <PrintText id="PT0026" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0027" name="Oruha">A limpeza fica com você, Kiyoura.</PrintText>
+        <PrintText id="PT0028" name="Noan">Uma velha chata reclamou hoje que a varanda estava suja.</PrintText>
+        <PrintText id="PT0029" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0030" name="Noan">Pelo menos faça isso. Tenho certeza de que a Srta. Yoko vai te perdoar um pouco se fizer.</PrintText>
+        <PrintText id="PT0031" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0032" name="Oruha">Bom, se cuida.</PrintText>
+        <PrintText id="PT0033" name="Noan">Tchau.</PrintText>
+    </File>
+    <File name="01-I0-B00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Uah...</PrintText>
+        <PrintText id="PT0002" name="Driver A">Ei, olha aquilo.</PrintText>
+        <PrintText id="PT0003" name="Passenger A">Uau, o quê?</PrintText>
+        <PrintText id="PT0004" name="Driver A">Aposto que ela é daquele restaurante ali.</PrintText>
+        <PrintText id="PT0005" name="Passenger A">Que uniforme.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0007" name="Passenger B">Uau, olha só.</PrintText>
+        <PrintText id="PT0008" name="Passenger C">Legal.</PrintText>
+        <PrintText id="PT0009" name="Driver B">É, isso aí é coisa boa.</PrintText>
+        <PrintText id="PT0010" name="Passenger B">Quer passar lá?</PrintText>
+        <PrintText id="PT0011" name="Passenger C">Da próxima vez!</PrintText>
+        <PrintText id="PT0012" name="Driver B">Radish, hein... Beleza, vou ter que lembrar disso.</PrintText>
+        <PrintText id="PT0013" name="Passenger B">Hahaha.</PrintText>
+        <PrintText id="PT0014" name="Driver C">Uau, o que é aquilo?</PrintText>
+        <PrintText id="PT0015" name="Passenger D">Que horror.</PrintText>
+        <PrintText id="PT0016" name="Driver C">Mas acho que ela é bonitinha.</PrintText>
+        <PrintText id="PT0017" name="Passenger D">É, mas... está tão exposta que parece que vai acabar mostrando tudo.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">N-Não consigo.</PrintText>
+    </File>
+    <File name="01-I0-B01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Uuuh...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Isso é tão constrangedor.</PrintText>
+        <PrintText id="PT0003" name="Inori">Uuh... Que calor... Água...</PrintText>
+        <PrintText id="PT0004" name="Setsuna">E-Eu devia só me apressar, molhar a calçada e voltar para dentro... É.</PrintText>
+        <PrintText id="PT0005" name="Ryuji">Sai comigo amanhã~</PrintText>
+        <PrintText id="PT0006" name="Tohma">Hehe, ela te odeia, cara.</PrintText>
+        <PrintText id="PT0007" name="Ryuji">Ela só é tímida.</PrintText>
+        <PrintText id="PT0008" name="Ryuji">Ah. Ahn... Kiyoura, certo?</PrintText>
+        <PrintText id="PT0009" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0010" name="Ryuji">Até mais!</PrintText>
+        <PrintText id="PT0011" name="Ryuji">Ahaha.</PrintText>
+        <PrintText id="PT0012" name="Tohma">Hahaha.</PrintText>
+        <PrintText id="PT0013" name="Setsuna">Hyaa?!</PrintText>
+        <PrintText id="PT0014" name="Setsuna">~~~!</PrintText>
+        <PrintText id="PT0015" name="Setsuna">Ugh, eu odeio isso.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Eep?!</PrintText>
+        <PrintText id="PT0017" name="Inori">Bwah.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">O-O quê—?</PrintText>
+        <PrintText id="PT0019" name="Inori">Eu não lembro de ter pedido para você jogar água em mim!</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Aaah, d-desculpa mesmo!!</PrintText>
+        <PrintText id="PT0021" name="Inori">Acho que posso te perdoar...</PrintText>
+        <PrintText id="PT0022" name="Inori">Ah!</PrintText>
+        <PrintText id="PT0023" name="Setsuna">Sim?</PrintText>
+        <PrintText id="PT0024" name="Inori">Emergência, abaixa!</PrintText>
+        <PrintText id="PT0025" name="Setsuna">O-O quê...?</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Emergência... A-Ahn?</PrintText>
+        <PrintText id="PT0027" name="Setsuna">I-Isso está meio desconfortável.</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Por favor, sai de cima de mim.</PrintText>
+        <PrintText id="PT0029" name="Inori">Agora eu não posso.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Ah! Ei... Não me puxa assim, você vai...</PrintText>
+        <PrintText id="PT0031" name="Kazuha">Oh, aquela não é uma das garotas do Radish...?</PrintText>
+        <PrintText id="PT0032" name="Karen">Hã? O quê?</PrintText>
+        <PrintText id="PT0033" name="Inori">Eep!</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Ahh!</PrintText>
+        <PrintText id="PT0035" name="Karen">Uau!</PrintText>
+        <PrintText id="PT0036" name="Futaba">Oh, meu Deus.</PrintText>
+        <PrintText id="PT0037" name="Kazuha">Kyaa.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">~~~~~~!!!</PrintText>
+        <PrintText id="PT0039" name="Setsuna">Hiyah!</PrintText>
+        <PrintText id="PT0040" name="Inori">Ah!</PrintText>
+        <PrintText id="PT0041" name="Inori">Não...</PrintText>
+        <PrintText id="PT0042" name="Inori">Ngyuu.</PrintText>
+    </File>
+    <File name="01-I0-B02.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Ahn... Acabei de terminar a limpeza e fechar a loja. Ahn... O que aconteceu com aquela garota de antes? Eu ligo de novo mais tarde.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Hm.</PrintText>
+        <PrintText id="PT0003" name="Sekai">Fuaa...</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Sekai, você está bem?</PrintText>
+        <PrintText id="PT0005" name="Sekai">Mais ou menos.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Então, sua mãe já voltou?</PrintText>
+        <PrintText id="PT0007" name="Sekai">Ela disse que voltaria por volta das oito.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Entendi. Então passo aí mais tarde.</PrintText>
+        <PrintText id="PT0009" name="Sekai">Nnm...</PrintText>
+    </File>
+    <File name="01-I0-C00.ENG.ORS">
+        <PrintText id="PT0001" name="Karen">A Futaba já foi lá antes.</PrintText>
+        <PrintText id="PT0002" name="Futaba">Hã? É, eu fui antes.</PrintText>
+        <PrintText id="PT0003" name="Otome">Karen.</PrintText>
+        <PrintText id="PT0004" name="Karen">Ah, Otome. A gente acabou de ver umas coisas de sexo e violência acontecendo na frente do Radish.</PrintText>
+        <PrintText id="PT0005" name="Otome">Não faço ideia do que você está falando.</PrintText>
+        <PrintText id="PT0006" name="Karen">Ahn... É meio difícil explicar.</PrintText>
+        <PrintText id="PT0007" name="Otome">A associação de jovens já está se reunindo.</PrintText>
+        <PrintText id="PT0008" name="Karen">Ah, tá.</PrintText>
+    </File>
+    <File name="01-I0-D00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">...</PrintText>
+        <PrintText id="PT0002" name="Sekai">Parece que a casa do Itou fica bem perto daqui.</PrintText>
+        <PrintText id="PT0003" name="Setsuna">Nn.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">...</PrintText>
+        <PrintText id="PT0005" name="Setsuna">Ainda vai demorar um pouco para a mãe da Sekai voltar...</PrintText>
+        <PrintText id="PT0006" name="Setsuna">...</PrintText>
+        <PrintText id="PT0007" name="Sekai">Tipo, o Itou é aquele que te ajudou na cerimônia de entrada e te mandou uma foto para o celular...</PrintText>
+        <PrintText id="PT0008" name="Setsuna">V-Você lembra disso?</PrintText>
+        <PrintText id="PT0009" name="Sekai">Ele pode aparecer no restaurante.</PrintText>
+        <PrintText id="PT0010" name="Sekai">E, mesmo que não apareça, você pode acabar esbarrando nele no caminho de ida ou de volta. Talvez vocês possam se conhecer melhor.</PrintText>
+        <PrintText id="PT0011" name="Setsuna">...</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Eu devia estar preocupada com ela, não pensando em coisas tão bobas...</PrintText>
+        <PrintText id="PT0013" name="Setsuna">Então, acho que... em homenagem ao meu trabalho de verão, vou dar uma olhada na casa dele de longe.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Só para olhar...</PrintText>
+    </File>
+    <File name="01-I0-D01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Então é aqui...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0003" name="Setsuna">...Pronto, já basta. Agora tenho minha lembrança do verão.</PrintText>
+        <PrintText id="PT0004" name="Itaru">Kyaha!</PrintText>
+        <PrintText id="PT0005" name="Itaru">Anda logo, Makoto... ah.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0007" name="Setsuna">Ah. Daquela vez à tarde...</PrintText>
+        <PrintText id="PT0008" name="Itaru">Ehehe... Parfait...</PrintText>
+        <PrintText id="PT0009" name="Setsuna">Hã...? Hã...?</PrintText>
+        <PrintText id="PT0010" name="Makoto">Foi mal por isso. Itaru, o que você está... hã?</PrintText>
+        <PrintText id="PT0011" name="Setsuna">Não pode ser...</PrintText>
+        <PrintText id="PT0012" name="Makoto">...Kiyoura?</PrintText>
+        <PrintText id="PT0013" name="Setsuna">...</PrintText>
+        <PrintText id="PT0014" name="Makoto">...</PrintText>
+        <PrintText id="PT0015" name="Setsuna">Itou...</PrintText>
+    </File>
+    <File name="01-I0-D02.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Você é a Kiyoura, não é?</PrintText>
+        <PrintText id="PT0002" name="Makoto">Uau, que coincidência. Você mora por aqui?</PrintText>
+        <PrintText id="PT0003" name="Setsuna">Não.</PrintText>
+        <PrintText id="PT0004" name="Makoto"> Ah, é. Você mora em Motehara, não é?</PrintText>
+        <PrintText id="PT0005" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0006" name="Makoto">Hã? Estou errado?</PrintText>
+        <PrintText id="PT0007" name="Setsuna">N-Não. A gente já se encontrou antes, mas... como você sabia?</PrintText>
+        <PrintText id="PT0008" name="Makoto">Você falou isso quando se apresentou para a turma.</PrintText>
+        <PrintText id="PT0009" name="Setsuna">É, mas...</PrintText>
+        <PrintText id="PT0010" name="Makoto"> Eu só meio que lembrei. Conversei com você no primeiro dia. A gente discutiu sobre se você estava chorando ou não.</PrintText>
+        <PrintText id="PT0011" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0012" name="Makoto">Eu normalmente nem lembro o nome das pessoas das minhas turmas, mas você me causou uma impressão forte.</PrintText>
+        <PrintText id="PT0013" name="Setsuna">S-Sério...</PrintText>
+        <PrintText id="PT0014" name="Makoto">Então, o que você está fazendo aqui? Ah, veio dar um mergulho no mar, talvez?</PrintText>
+        <PrintText id="PT0015" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0016" name="Makoto">Então...</PrintText>
+        <PrintText id="PT0017" name="Setsuna">...Eu tenho um trabalho.</PrintText>
+        <PrintText id="PT0018" name="Makoto">Um trabalho?</PrintText>
+        <PrintText id="PT0019" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0020" name="Itaru">Makoto...</PrintText>
+        <PrintText id="PT0021" name="Makoto">Bom, Kiyoura, é melhor a gente ir.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Tá bom, tchau.</PrintText>
+        <PrintText id="PT0023" name="Makoto">Ah, é verdade.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Hã...?</PrintText>
+        <PrintText id="PT0025" name="Makoto">Eu costumo ficar por esta região durante as férias de verão. Se estiver livre, aparece para a gente passar um tempo junto.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0027" name="Makoto">Você costuma sair do trabalho mais ou menos neste horário? Eu geralmente fico bem por perto.</PrintText>
+        <PrintText id="PT0028" name="Setsuna">...É.</PrintText>
+        <PrintText id="PT0029" name="Makoto">Até mais. Cuidado no caminho para casa!</PrintText>
+        <PrintText id="PT0030" name="Setsuna">...</PrintText>
+        <PrintText id="PT0031" name="Setsuna">...</PrintText>
+    </File>
+    <File name="01-I0-D03.ENG.ORS"/>
+    <File name="01-I0-E00.ENG.ORS">
+        <PrintText id="PT0001" name="Sekai">Fuwaa...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Sekai.</PrintText>
+        <PrintText id="PT0003" name="Sekai">Bem-vinda de volta.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Obrigada. Como você está se sentindo?</PrintText>
+        <PrintText id="PT0005" name="Sekai">Ainda bem mal~</PrintText>
+        <PrintText id="PT0006" name="Setsuna">É melhor estar boa amanhã.</PrintText>
+        <PrintText id="PT0007" name="Sekai">Bom, eu fui ao médico.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0009" name="Sekai">E ele mandou eu ficar de repouso.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Isso de novo... Se você não gosta do seu trabalho...</PrintText>
+        <PrintText id="PT0011" name="Sekai">Não é isso. Eu gosto do meu trabalho... E quero ir, mas o médico disse que eu não posso.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">...Não é resfriado?</PrintText>
+        <PrintText id="PT0013" name="Sekai">É.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">É algo sério?</PrintText>
+        <PrintText id="PT0015" name="Sekai">É caxumba.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Caxumba?!</PrintText>
+        <PrintText id="PT0017" name="Sekai">É...</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Isso não é uma coisa que só criança pega?</PrintText>
+        <PrintText id="PT0019" name="Sekai">Não. Tem gente que não tomou a vacina, e em algumas pessoas que tomaram ela simplesmente não funciona muito bem.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0021" name="Sekai">É... Então eu não devo sair de casa por um tempo.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">É... Isso realmente parece um problema.</PrintText>
+        <PrintText id="PT0023" name="Sekai">Desculpa.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Você não precisa pedir desculpas.</PrintText>
+        <PrintText id="PT0025" name="Sekai">Mas, Setsuna, você odeia fazer o meu trabalho...</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Tudo bem.</PrintText>
+        <PrintText id="PT0027" name="Sekai">Obrigada... Setsuna...</PrintText>
+        <PrintText id="PT0028" name="Setsuna">...Bom, talvez seja uma boa desculpa.</PrintText>
+        <PrintText id="PT0029" name="Sekai">Hã?</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Ah, nada.</PrintText>
+        <PrintText id="PT0031" name="Sekai">Ah, então...</PrintText>
+        <PrintText id="PT0032" name="Setsuna">Hm?</PrintText>
+        <PrintText id="PT0033" name="Sekai">Eu estou contagiosa, então você não devia vir me visitar até eu melhorar.</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Hã... Mas—</PrintText>
+        <PrintText id="PT0035" name="Sekai">Ei, Setsuna.</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0037" name="Sekai">Por favor, cuida da minha mãe.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Haa... Acho que eu só vou acabar atrapalhando.</PrintText>
+        <PrintText id="PT0039" name="Sekai">Aconteceu alguma coisa no trabalho hoje?</PrintText>
+        <PrintText id="PT0040" name="Setsuna">É. Eu devia conversar com a sua mãe sobre isso...</PrintText>
+        <PrintText id="PT0041" name="Sekai">Ah, perfeito. Ela acabou de chegar em casa.</PrintText>
+        <PrintText id="PT0042" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0043" name="Youko">Cheguei.</PrintText>
+        <PrintText id="PT0044" name="Sekai">Bem-vinda, mãe.</PrintText>
+        <PrintText id="PT0045" name="Setsuna">Bem-vinda.</PrintText>
+        <PrintText id="PT0046" name="Youko">Oh, a Se-chan também está aqui. Bom trabalho hoje.</PrintText>
+        <PrintText id="PT0047" name="Setsuna">Ah, obrigada...</PrintText>
+        <PrintText id="PT0048" name="Youko">Perfeito. Entra.</PrintText>
+        <PrintText id="PT0049" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0050" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0051" name="Youko">Parece que ela não tem para onde ir, então vou cuidar dela por enquanto.</PrintText>
+        <PrintText id="PT0052" name="Setsuna">O quê?!</PrintText>
+        <PrintText id="PT0053" name="Inori">Isso. Prazer em conhecer vocês.</PrintText>
+        <PrintText id="PT0054" name="Setsuna">E-Ei! Você não pode fazer isso!</PrintText>
+        <PrintText id="PT0055" name="Youko">Hã? Por quê?</PrintText>
+        <PrintText id="PT0056" name="Inori">Eu falei que só ia causar problemas.</PrintText>
+        <PrintText id="PT0057" name="Youko">Ah, claro que não, está tudo bem.</PrintText>
+        <PrintText id="PT0058" name="Inori">Mas—</PrintText>
+        <PrintText id="PT0059" name="Youko">Se-chan, você fez algo ruim com ela, então não devia falar assim.</PrintText>
+        <PrintText id="PT0060" name="Setsuna">N-Não, não foi isso que eu quis dizer.</PrintText>
+        <PrintText id="PT0061" name="Sekai">É, Setsuna, eu não estou entendendo muito bem o que está acontecendo, mas—</PrintText>
+        <PrintText id="PT0062" name="Setsuna">Sekai, fica quieta.</PrintText>
+        <PrintText id="PT0063" name="Sekai">Ei!</PrintText>
+        <PrintText id="PT0064" name="Setsuna">Srta. Yoko.</PrintText>
+        <PrintText id="PT0065" name="Youko">Eu não posso simplesmente abandonar uma criança com problemas. Vai ser só por um tempinho.</PrintText>
+        <PrintText id="PT0066" name="Inori">É. Vou me comportar.</PrintText>
+        <PrintText id="PT0067" name="Setsuna">Esse não é o problema!!</PrintText>
+        <PrintText id="PT0068" name="Youko">Então qual é?</PrintText>
+        <PrintText id="PT0069" name="Setsuna">...A Sekai está com caxumba.</PrintText>
+        <PrintText id="PT0070" name="Youko">Hã?</PrintText>
+        <PrintText id="PT0071" name="Inori">Caxumba?</PrintText>
+        <PrintText id="PT0072" name="Youko">Você nunca teve?</PrintText>
+        <PrintText id="PT0073" name="Inori">Não!</PrintText>
+        <PrintText id="PT0074" name="Youko">A-Ah, não...</PrintText>
+        <PrintText id="PT0075" name="Setsuna">Uuh.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Vem para casa comigo.</PrintText>
+        <PrintText id="PT0077" name="Youko">Obrigada, Se-chan!</PrintText>
+        <PrintText id="PT0078" name="Inori">É, obrigada.</PrintText>
+    </File>
+    <File name="01-I0-F00.ENG.ORS">
+        <PrintText id="PT0001" name="Inori">É aqui?</PrintText>
+        <PrintText id="PT0002" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0003" name="Inori">Então, o meu quarto é...</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Ah, espera.</PrintText>
+        <PrintText id="PT0005" name="Inori">É, aqui está perfeito.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Esse é o meu quarto...</PrintText>
+        <PrintText id="PT0007" name="Inori">Obrigada por me acolher.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não, ahn, esse é o meu quarto, então...</PrintText>
+        <PrintText id="PT0009" name="Inori">Uuh, ai, ai, ai...</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0011" name="Inori">Acho que o meu ferimento abriu de novo...</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Ah... Ahn... V-Você está bem?</PrintText>
+        <PrintText id="PT0013" name="Inori">Só deixa eu descansar um pouco aí dentro.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0015" name="Inori">Boa noite.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Ei, espera.</PrintText>
+        <PrintText id="PT0017" name="Setsuna">Uuh.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Isso é péssimo.</PrintText>
+        <PrintText id="PT0019" name="Setsuna">...Bom, acho que não foi de todo ruim.</PrintText>
+    </File>
+    <File name="01-I0-G00.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Fuah.</PrintText>
+        <PrintText id="PT0002" name="Otome">Itou.</PrintText>
+        <PrintText id="PT0003" name="Makoto">Hm? O que foi, Katou?</PrintText>
+        <PrintText id="PT0004" name="Otome">Ahn. Nada demais, mas... você tem planos?</PrintText>
+        <PrintText id="PT0005" name="Makoto">A mamãe e a Itaru saíram, então eu não tenho nada para fazer. Vou pescar hoje.</PrintText>
+        <PrintText id="PT0006" name="Otome">Ah, tá.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Ah, quer vir comigo, Katou?</PrintText>
+        <PrintText id="PT0008" name="Otome">Ahn. Eu queria, mas... minha agenda está bem cheia hoje.</PrintText>
+        <PrintText id="PT0009" name="Makoto">Você está com o Take, então imagino que esteja resolvendo coisas para a sua família?</PrintText>
+        <PrintText id="PT0010" name="Otome">Algo assim.</PrintText>
+        <PrintText id="PT0011" name="Makoto">Bom, divirta-se.</PrintText>
+        <PrintText id="PT0012" name="Otome">E-Então, Itou.</PrintText>
+        <PrintText id="PT0013" name="Makoto">Hm?</PrintText>
+        <PrintText id="PT0014" name="Otome">O que você está pensando em fazer nas férias de verão?</PrintText>
+        <PrintText id="PT0015" name="Makoto">Férias de verão, hein...</PrintText>
+        <SetSELECT id="SEL0001" sel1="Quero criar muitas lembranças" sel2="Quero ir a algum lugar"/>
+    </File>
+    <File name="01-I0-G01.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Quero criar muitas lembranças boas.</PrintText>
+        <PrintText id="PT0002" name="Otome">Lembranças?</PrintText>
+        <PrintText id="PT0003" name="Makoto">Não tenho nada concreto em mente. Mas, tipo, começar algo novo ou conhecer gente nova, coisas assim.</PrintText>
+        <PrintText id="PT0004" name="Otome">Para esquecer o passado?</PrintText>
+        <PrintText id="PT0005" name="Makoto">Haha. Bom, o ensino fundamental foi bem maluco.</PrintText>
+        <PrintText id="PT0006" name="Otome">Entendi.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Bom, até mais.</PrintText>
+        <PrintText id="PT0008" name="Otome">Até mais.</PrintText>
+    </File>
+    <File name="01-I0-G02.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Quero ir a algum lugar.</PrintText>
+        <PrintText id="PT0002" name="Otome">Hã?! Aonde?</PrintText>
+        <PrintText id="PT0003" name="Makoto">Não tenho nenhum lugar específico em mente. Talvez eu tenha algum tempo livre depois que a Itaru for embora.</PrintText>
+        <PrintText id="PT0004" name="Otome">Vai encontrar alguém?</PrintText>
+        <PrintText id="PT0005" name="Makoto">Como eu disse, não é esse tipo de coisa.</PrintText>
+        <PrintText id="PT0006" name="Otome">Hmm.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Bom, os peixes estão me esperando.</PrintText>
+        <PrintText id="PT0008" name="Otome">Tchau.</PrintText>
+    </File>
+    <File name="01-I0-G03.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">...</PrintText>
+        <PrintText id="PT0002" name="Otome">Itou, você está escondendo alguma coisa?</PrintText>
+        <PrintText id="PT0003" name="Makoto">Não, boba. Eu só não tenho nada em mente.</PrintText>
+        <PrintText id="PT0004" name="Otome">É mesmo?</PrintText>
+        <PrintText id="PT0005" name="Makoto">Sério.</PrintText>
+        <PrintText id="PT0006" name="Otome">Hmm.</PrintText>
+        <PrintText id="PT0007" name="Makoto">Bom, se tiver alguma ideia, me avisa.</PrintText>
+        <PrintText id="PT0008" name="Otome">É.</PrintText>
+    </File>
+    <File name="01-I0-G04.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Férias de verão, hein?</PrintText>
+        <PrintText id="PT0002" name="Makoto">Eu queria me divertir um pouco.</PrintText>
+        <SetSELECT id="SEL0001" sel1="Como antigamente..." sel2="NULL"/>
+    </File>
+    <File name="01-I0-G05.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Como antigamente...</PrintText>
+    </File>
+    <File name="01-I0-G06.ENG.ORS">
+        <PrintText id="PT0001" name="Makoto">Fuah...</PrintText>
+    </File>
+    <File name="Z1-00-A01.ENG.ORS">
+        <PrintText id="PT0001" name="Sekai">Fuwaa...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Sekai.</PrintText>
+        <PrintText id="PT0003" name="Sekai">Bem-vinda de volta.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Obrigada. Como você está se sentindo?</PrintText>
+        <PrintText id="PT0005" name="Sekai">Ainda bem mal~</PrintText>
+        <PrintText id="PT0006" name="Setsuna">É melhor estar boa amanhã. Eu disse à sua mãe que faria você ir trabalhar amanhã.</PrintText>
+        <PrintText id="PT0007" name="Sekai">Ugh... É, mas...</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Nem pense em dizer que quer faltar ao trabalho de novo.</PrintText>
+        <PrintText id="PT0009" name="Sekai">Não... Ahn, eu fui ao médico.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0011" name="Sekai">É. E ele mandou eu ficar de repouso.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Isso de novo... Se você não gosta do seu trabalho—</PrintText>
+        <PrintText id="PT0013" name="Sekai">Não é isso. Eu gosto do meu trabalho... E quero ir, mas o médico disse que eu não posso.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">...Não é resfriado?</PrintText>
+        <PrintText id="PT0015" name="Sekai">É.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">É algo sério?</PrintText>
+        <PrintText id="PT0017" name="Sekai">É caxumba.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Caxumba?!</PrintText>
+        <PrintText id="PT0019" name="Sekai">É...</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Isso não é uma coisa que só criança pega?</PrintText>
+        <PrintText id="PT0021" name="Sekai">Não. Tem gente que não tomou a vacina, e em algumas pessoas que tomaram ela simplesmente não funciona muito bem.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0023" name="Sekai">É... Então eu não devo sair de casa por um tempo.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É... Isso realmente parece um problema.</PrintText>
+        <PrintText id="PT0025" name="Sekai">Desculpa.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Você não precisa pedir desculpas.</PrintText>
+        <PrintText id="PT0027" name="Sekai">Mas, Setsuna, você odeia fazer o meu trabalho...</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Tudo bem.</PrintText>
+        <PrintText id="PT0029" name="Sekai">Obrigada... Setsuna...</PrintText>
+        <PrintText id="PT0030" name="Setsuna">...Bom, talvez seja uma boa desculpa.</PrintText>
+        <PrintText id="PT0031" name="Sekai">Hã?</PrintText>
+        <PrintText id="PT0032" name="Setsuna">Ah, nada.</PrintText>
+        <PrintText id="PT0033" name="Sekai">Ah, então...</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Hm?</PrintText>
+        <PrintText id="PT0035" name="Sekai">Eu estou contagiosa, então você não devia vir me visitar até eu melhorar.</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Hã... Mas—</PrintText>
+        <PrintText id="PT0037" name="Sekai">Não se preocupa. A mamãe vai deixar um estoque de coisas para mim.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Mas...</PrintText>
+        <PrintText id="PT0039" name="Sekai">E se você pegar de mim, eu...</PrintText>
+        <PrintText id="PT0040" name="Setsuna">Sekai...</PrintText>
+        <PrintText id="PT0041" name="Sekai">Não vou ter mais ninguém para pedir que me substitua, sabe?</PrintText>
+        <PrintText id="PT0042" name="Setsuna">Hmph, então é isso?</PrintText>
+        <PrintText id="PT0043" name="Sekai">É. Ahaha.</PrintText>
+        <PrintText id="PT0044" name="Setsuna">Se você já está bem o bastante para brincar comigo, tenho certeza de que vai melhorar rapidinho.</PrintText>
+        <PrintText id="PT0045" name="Sekai">Vou me esforçar.</PrintText>
+        <PrintText id="PT0046" name="Setsuna">Ei, Sekai.</PrintText>
+        <PrintText id="PT0047" name="Sekai">Hm?</PrintText>
+        <PrintText id="PT0048" name="Setsuna">Ouvi dizer que o Radish é um lugar muito disputado para trabalhar.</PrintText>
+        <PrintText id="PT0049" name="Sekai">Parece que sim.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">Então vocês vão receber outros candidatos, por que não dão a vaga para um deles?</PrintText>
+        <PrintText id="PT0051" name="Sekai">Hmm...</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Não estou dizendo que não vou fazer, mas talvez tenha alguém mais qualificado...</PrintText>
+        <PrintText id="PT0053" name="Sekai">Mas eu quero que você faça, Setsuna.</PrintText>
+        <PrintText id="PT0054" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0055" name="Sekai">A mamãe realmente está precisando de ajuda agora.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Mas...</PrintText>
+        <PrintText id="PT0057" name="Sekai">O gerente anterior foi transferido de volta para a matriz, então a mamãe acabou de ser promovida a gerente.</PrintText>
+        <PrintText id="PT0058" name="Setsuna">Ah, é mesmo.</PrintText>
+        <PrintText id="PT0059" name="Sekai">E todas as garotas que gostavam do gerente anterior pediram demissão quando ele foi embora.</PrintText>
+        <PrintText id="PT0060" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0061" name="Sekai">Então agora são todas recém-contratadas e está uma loucura.</PrintText>
+        <PrintText id="PT0062" name="Setsuna">...Você também não é tão diferente delas, mas está falando como se fosse uma veterana?</PrintText>
+        <PrintText id="PT0063" name="Sekai">E, tipo, a mamãe precisa criar um novo cardápio, assumir o trabalho que a matriz fazia e ainda abrir franquias no exterior.</PrintText>
+        <PrintText id="PT0064" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0065" name="Sekai">E também tem os preparativos para a reforma da loja, reuniões com o coordenador de alimentos e tudo mais...</PrintText>
+        <PrintText id="PT0066" name="Setsuna">É..</PrintText>
+        <PrintText id="PT0067" name="Sekai">Ela só quer contratar pessoas em quem possa confiar, mas... falar é mais fácil do que fazer.</PrintText>
+        <PrintText id="PT0068" name="Setsuna">Mas não é como se eu pudesse fazer alguma coisa...</PrintText>
+        <PrintText id="PT0069" name="Sekai">Não, a mamãe disse que você deixa ela tranquila.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0071" name="Sekai">Então foi por isso que eu quis pedir para você.</PrintText>
+        <PrintText id="PT0072" name="Setsuna">Acho que você me vendeu bem demais.</PrintText>
+        <PrintText id="PT0073" name="Sekai">Ei, Setsuna.</PrintText>
+        <PrintText id="PT0074" name="Setsuna">Hm?</PrintText>
+        <PrintText id="PT0075" name="Sekai">Por favor, cuida da mamãe.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Haa... Tá bom.</PrintText>
+        <PrintText id="PT0077" name="Sekai">Eheh. Essa é a minha Setsuna.</PrintText>
+        <PrintText id="PT0078" name="Setsuna">Bom, vou para casa dormir um pouco para amanhã. Se cuida.</PrintText>
+        <PrintText id="PT0079" name="Sekai">Você consegue.</PrintText>
+        <PrintText id="PT0080" name="Setsuna">Boa noite.</PrintText>
+    </File>
+    <File name="Z1-00-B01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0002" name="Oruha">Oh? Ela chegou.</PrintText>
+        <PrintText id="PT0003" name="Noan">Oh. Novata à vista.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">P-Prazer em conhecer vocês.</PrintText>
+        <PrintText id="PT0005" name="Noan">Eu sou a Noan. E esta é a Oruha.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Eu sou Kiyoura Se...</PrintText>
+        <PrintText id="PT0007" name="Oruha">...Outra amiga da gerente?</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Hã...?</PrintText>
+        <PrintText id="PT0009" name="Noan">A Sekai é filha da gerente, então a gente estava se perguntando se você também era parente ou algo assim.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">...</PrintText>
+        <PrintText id="PT0011" name="Oruha">Esse trabalho é muito disputado, então é difícil conseguir sem algum tipo de indicação. Você sabia?</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0013" name="Noan">Bom, nós conseguimos ser contratadas pelas nossas habilidades, não por indicação.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">...</PrintText>
+        <PrintText id="PT0015" name="Oruha">Mas...</PrintText>
+        <PrintText id="PT0016" name="Oruha">...Por que você não mostra do que é capaz?</PrintText>
+        <PrintText id="PT0017" name="Noan">Eheh. Estamos com grandes expectativas. Dê o seu melhor.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0019" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0021" name="CustomerA">Ahn... Tem mesa para duas pessoas?</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0023" name="CustomerB">Área para fumantes.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0025" name="CustomerA">Moça?</PrintText>
+        <PrintText id="PT0026" name="Oruha">Ah, podem entrar! Bem-vindos ao Radish!</PrintText>
+        <PrintText id="PT0027" name="CustomerA">Ah, obrigado.</PrintText>
+        <PrintText id="PT0028" name="Oruha">Duas pessoas, área para fumantes? Por aqui!</PrintText>
+        <PrintText id="PT0029" name="CustomerA">Obrigado.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0031" name="Oruha">Ei.</PrintText>
+        <PrintText id="PT0032" name="Setsuna">Ahn... o quê?</PrintText>
+        <PrintText id="PT0033" name="Oruha">Não fica aí parada. Quando entrar um cliente, pelo menos leve até uma mesa.</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Desculpa.</PrintText>
+        <PrintText id="PT0035" name="Oruha">Você decorou a saudação de atendimento?</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0037" name="Oruha">Sabe usar o PDA?</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0039" name="Oruha">Então tá, vou deixar com você! De qualquer forma, não tem ninguém aqui.</PrintText>
+        <PrintText id="PT0040" name="Setsuna">......</PrintText>
+        <PrintText id="PT0041" name="Setsuna">Talvez eu devesse ter recusado mesmo...</PrintText>
+        <PrintText id="PT0042" name="Kokoro">Ahn, com licença.</PrintText>
+        <PrintText id="PT0043" name="Setsuna">Ah, em que posso ajudar?</PrintText>
+        <PrintText id="PT0044" name="Kokoro">Pode trazer mais, por favor?</PrintText>
+        <PrintText id="PT0045" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0046" name="Kokoro">Mais do mesmo.</PrintText>
+        <PrintText id="PT0047" name="Setsuna">Do mesmo...</PrintText>
+        <PrintText id="PT0048" name="Kokoro">Você não lembra? Nossa, moça, você está encrencada. Vai, confere a comanda.</PrintText>
+        <PrintText id="PT0049" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">Ahn... A bebida...</PrintText>
+        <PrintText id="PT0051" name="Kokoro">Laranjada.</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0053" name="Kokoro">Ehehe. Se não se importar!</PrintText>
+        <PrintText id="PT0054" name="Setsuna">C-Claro...</PrintText>
+        <PrintText id="PT0055" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Ahn, ah, sim?</PrintText>
+        <PrintText id="PT0057" name="Kokoro">Tá. Agora, pegue duas medidas iguais de A e...</PrintText>
+        <PrintText id="PT0058" name="Makoto's Mom">Posso acrescentar uma coisa ao meu pedido?</PrintText>
+        <PrintText id="PT0059" name="Setsuna">Ah, sim. Vou trazer o cardápio.</PrintText>
+        <PrintText id="PT0060" name="Makoto's Mom">Não precisa. Um parfait para ela, por favor.</PrintText>
+        <PrintText id="PT0061" name="Setsuna">Ah. Sim. Um parfait.</PrintText>
+        <PrintText id="PT0062" name="Setsuna">Hã? Laranjada? Não, espera, era um parfait...</PrintText>
+        <PrintText id="PT0063" name="Itaru">Parfait.</PrintText>
+        <PrintText id="PT0064" name="Setsuna">Wah.</PrintText>
+        <PrintText id="PT0065" name="Makoto's Mom">Ei.</PrintText>
+        <PrintText id="PT0066" name="Itaru">Auu...</PrintText>
+        <PrintText id="PT0067" name="Makoto's Mom">Desculpa.</PrintText>
+        <PrintText id="PT0068" name="Setsuna">Não, tudo bem...</PrintText>
+        <PrintText id="PT0069" name="Makoto's Mom">Pode apressar esse pedido? Tenho um compromisso.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">Ah, claro.</PrintText>
+        <PrintText id="PT0071" name="Itaru">Parfait♪ Parfait♪</PrintText>
+        <PrintText id="PT0072" name="Makoto's Mom">Eu pedi um parfait para você, então se comporte direitinho, tá?</PrintText>
+        <PrintText id="PT0073" name="Itaru">Tá!</PrintText>
+        <PrintText id="PT0074" name="Setsuna">Já lancei o pedido.</PrintText>
+        <PrintText id="PT0075" name="Noan">Ah, ótimo. Bom, já que terminou aqui, fica com o salão.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0077" name="Noan">Aqueles idiotas que tentaram dar em cima da gente devem chegar logo, e eu não quero lidar com eles.</PrintText>
+        <PrintText id="PT0078" name="Setsuna">Eu também não quero lidar com eles...</PrintText>
+        <PrintText id="PT0079" name="Noan">Do que você está falando? Isso vai te ajudar a ficar mais à vontade com os clientes.</PrintText>
+        <PrintText id="PT0080" name="Setsuna">Ah... Entendi.</PrintText>
+        <PrintText id="PT0081" name="Noan">Isso. Só estou pensando no que é melhor para você.</PrintText>
+        <PrintText id="PT0082" name="Setsuna">Ah... Então desculpa. Vou dar o meu melhor.</PrintText>
+        <PrintText id="PT0083" name="Noan">Ahaha. Continue assim.</PrintText>
+        <PrintText id="PT0084" name="Setsuna">Ah... Vou sim.</PrintText>
+        <PrintText id="PT0085" name="Noan">Acho que eles já chegaram.</PrintText>
+        <PrintText id="PT0086" name="Setsuna">Estou indo.</PrintText>
+        <PrintText id="PT0087" name="Noan">Tá bom~</PrintText>
+        <PrintText id="PT0088" name="Oruha">...Para ela ficar mais à vontade, é?</PrintText>
+        <PrintText id="PT0089" name="Noan">Não subestime o poder da sugestão.</PrintText>
+        <PrintText id="PT0090" name="Oruha">Noan, você é bem cruel por trás dessa pose de boazinha...</PrintText>
+        <PrintText id="PT0091" name="Noan">Eheh. É mesmo?</PrintText>
+        <PrintText id="PT0092" name="Setsuna">Ah, olá. Bem-vindo ao Radish.</PrintText>
+        <PrintText id="PT0093" name="Ryuji">Só eu por enquanto, mas meus amigos vão chegar depois, então me arruma uma mesa.</PrintText>
+        <PrintText id="PT0094" name="Setsuna">C-Claro... Um lugar numa mesa, ahn... Desculpa... humm...</PrintText>
+        <PrintText id="PT0095" name="Ryuji">Hã... O que foi com você? É novata?</PrintText>
+        <PrintText id="PT0096" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0097" name="Ryuji">Haha. Legal. Prazer. Você deve estar nervosa.</PrintText>
+        <PrintText id="PT0098" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0099" name="Ryuji">Boa sorte. Ah, parece que tem lugar no terraço. Posso sentar lá fora?</PrintText>
+        <PrintText id="PT0100" name="Ryuji">Ei, você é bonitinha. Quer tomar alguma coisa comigo? Conheço um lugar ótimo.</PrintText>
+        <PrintText id="PT0101" name="Setsuna">N-Não, obrigada... Vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0102" name="Ryuji">Tá. Aliás, qual é o seu nome? Kiyoura... Heh, qual é o seu primeiro nome?</PrintText>
+        <PrintText id="PT0103" name="Setsuna">E-Eu vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0104" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0105" name="Setsuna">Se quer paquerar garotas, faça isso na praia.</PrintText>
+        <PrintText id="PT0106" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0107" name="Setsuna">Ah... Sim.</PrintText>
+        <PrintText id="PT0108" name="Makoto's Mom">Tenho uma pergunta rápida, se não se importar.</PrintText>
+        <PrintText id="PT0109" name="Setsuna">Claro.</PrintText>
+        <PrintText id="PT0110" name="Makoto's Mom">O parfait vem em um combo com suco de laranja?</PrintText>
+        <PrintText id="PT0111" name="Setsuna">Não. O parfait é servido sozinho numa taça de parfait.</PrintText>
+        <PrintText id="PT0112" name="Makoto's Mom">Entendi...</PrintText>
+        <PrintText id="PT0113" name="Setsuna">Ahn... Posso fazer alguma coisa pela senhora?</PrintText>
+        <PrintText id="PT0114" name="Makoto's Mom">Então acho que esse suco de laranja foi um engano?</PrintText>
+        <PrintText id="PT0115" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0116" name="Itaru">Mm... mm...</PrintText>
+        <PrintText id="PT0117" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0118" name="Makoto's Mom">O que eu faço...?</PrintText>
+        <PrintText id="PT0119" name="Setsuna">N-Nada. Não precisa fazer nada. Afinal, o erro foi meu...</PrintText>
+        <PrintText id="PT0120" name="Makoto's Mom">Oh?</PrintText>
+        <PrintText id="PT0121" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0122" name="Makoto's Mom">Bom, então tudo bem. Obrigada.</PrintText>
+        <PrintText id="PT0123" name="Setsuna">Imagina...</PrintText>
+        <PrintText id="PT0124" name="Setsuna">Então isso significa...</PrintText>
+        <PrintText id="PT0125" name="Kokoro">...</PrintText>
+        <PrintText id="PT0126" name="Setsuna">...Desculpa.</PrintText>
+        <PrintText id="PT0127" name="Kokoro">Tudo bem. Eu já enchi a barriga com a água que outra garçonete trouxe.</PrintText>
+        <PrintText id="PT0128" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0129" name="Kokoro">Você está mesmo encrencada, moça.</PrintText>
+        <PrintText id="PT0130" name="Setsuna">D-Desculpa...</PrintText>
+        <PrintText id="PT0131" name="Kokoro">Hmph!</PrintText>
+        <PrintText id="PT0132" name="Setsuna">Muito obrigada.</PrintText>
+        <PrintText id="PT0133" name="Setsuna">Fuu...</PrintText>
+        <PrintText id="PT0134" name="Youko">O que foi?</PrintText>
+        <PrintText id="PT0135" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0136" name="Youko">Você está exausta. Está na cara.</PrintText>
+        <PrintText id="PT0137" name="Setsuna">A Sekai é boa lidando com gente assim, mas eu? Nem tanto...</PrintText>
+        <PrintText id="PT0138" name="Youko">É, acho que sim. Mas eu acho que esse trabalho combina com você, Se-chan.</PrintText>
+        <PrintText id="PT0139" name="Setsuna">Bajulação não vai te levar a lugar nenhum.</PrintText>
+        <PrintText id="PT0140" name="Youko">Hã.</PrintText>
+        <PrintText id="PT0141" name="Setsuna">A Sekai ficou descansando, então já deve conseguir me substituir. Vou fazer ela vir amanhã.</PrintText>
+        <PrintText id="PT0142" name="Youko">Entendi... Que pena.</PrintText>
+        <PrintText id="PT0143" name="Setsuna">Ha.</PrintText>
+        <PrintText id="PT0144" name="Youko">Eu achava que você daria uma boa garçonete, Se-chan.</PrintText>
+        <PrintText id="PT0145" name="Setsuna">Uma boa garçonete...</PrintText>
+        <PrintText id="PT0146" name="Youko">É. Tão boa que poderíamos te chamar de a mais requisitada, a Rainha de Ginza...!</PrintText>
+        <PrintText id="PT0147" name="Setsuna">Acho que esse título não é para garçonetes.</PrintText>
+        <PrintText id="PT0148" name="Youko">Ahaha. É, acho que não.</PrintText>
+        <PrintText id="PT0149" name="Setsuna">Bom... Até que foi divertido.</PrintText>
+        <PrintText id="PT0150" name="Youko">Oh?</PrintText>
+        <PrintText id="PT0151" name="Setsuna">Eu sempre quis usar um uniforme desses. </PrintText>
+        <PrintText id="PT0152" name="Youko">Então venha amanhã também. </PrintText>
+        <PrintText id="PT0153" name="Setsuna">Amanhã eu vou arrastar a Sekai para cá, nem que precise amarrar uma corda no pescoço dela.</PrintText>
+        <PrintText id="PT0154" name="Youko">Ahaha.</PrintText>
+        <PrintText id="PT0155" name="Setsuna">Bom... Já está quase na hora de fechar.</PrintText>
+        <PrintText id="PT0156" name="Youko">Ah. Bom trabalho. Obrigada.</PrintText>
+        <PrintText id="PT0157" name="Setsuna">Obrigado.</PrintText>
+    </File>
+    <File name="Z1-I0-A00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0002" name="Oruha">Oh? Ela chegou.</PrintText>
+        <PrintText id="PT0003" name="Noan">Oh. Novata à vista.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">P-Prazer em conhecer vocês.</PrintText>
+        <PrintText id="PT0005" name="Noan">Eu sou a Noan. E esta é a Oruha.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Eu sou Kiyoura Se...</PrintText>
+        <PrintText id="PT0007" name="Oruha">Esse trabalho é muito disputado, então é difícil conseguir sem algum tipo de indicação. Você sabia?</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não...</PrintText>
+        <PrintText id="PT0009" name="Oruha">Você decorou a saudação de atendimento?</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0011" name="Oruha">Sabe usar o PDA?</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Mais ou menos...</PrintText>
+        <PrintText id="PT0013" name="Oruha">Então tá, vou deixar com você! De qualquer forma, não tem ninguém aqui.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">... </PrintText>
+        <PrintText id="PT0015" name="Setsuna">Talvez eu devesse ter recusado mesmo...</PrintText>
+        <PrintText id="PT0016" name="Kokoro">Ahn, com licença.</PrintText>
+        <PrintText id="PT0017" name="Setsuna">Ah, em que posso ajudar?</PrintText>
+        <PrintText id="PT0018" name="Kokoro">Pode trazer mais, por favor?</PrintText>
+        <PrintText id="PT0019" name="Setsuna">Ahn...</PrintText>
+        <PrintText id="PT0020" name="Kokoro">Mais do mesmo.</PrintText>
+        <PrintText id="PT0021" name="Setsuna">Do mesmo...</PrintText>
+        <PrintText id="PT0022" name="Kokoro">Você não lembra? Nossa, moça, você está encrencada. Vai, confere a comanda.</PrintText>
+        <PrintText id="PT0023" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">Ahn... A bebida...</PrintText>
+        <PrintText id="PT0025" name="Kokoro">Laranjada.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0027" name="Kokoro">Ehehe. Se não se importar!</PrintText>
+        <PrintText id="PT0028" name="Setsuna">C-Claro...</PrintText>
+        <PrintText id="PT0029" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Ahn, ah, sim?</PrintText>
+        <PrintText id="PT0031" name="Kokoro">Tá. Agora, pegue duas medidas iguais de A e...</PrintText>
+        <PrintText id="PT0032" name="Makoto's Mom">Posso acrescentar uma coisa ao meu pedido?</PrintText>
+        <PrintText id="PT0033" name="Setsuna">Ah, sim. Vou trazer o cardápio.</PrintText>
+        <PrintText id="PT0034" name="Makoto's Mom">Não precisa. Um parfait para ela, por favor.</PrintText>
+        <PrintText id="PT0035" name="Setsuna">Ah. Sim. Um parfait.</PrintText>
+        <PrintText id="PT0036" name="Setsuna">Hã? Laranjada? Não, espera, era um parfait...</PrintText>
+        <PrintText id="PT0037" name="Itaru">Parfait.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">Wah.</PrintText>
+        <PrintText id="PT0039" name="Makoto's Mom">Ei.</PrintText>
+        <PrintText id="PT0040" name="Itaru">Auu...</PrintText>
+        <PrintText id="PT0041" name="Makoto's Mom">Desculpa.</PrintText>
+        <PrintText id="PT0042" name="Setsuna">Não, tudo bem...</PrintText>
+        <PrintText id="PT0043" name="Makoto's Mom">Pode apressar esse pedido? Tenho um compromisso.</PrintText>
+        <PrintText id="PT0044" name="Setsuna">Ah, claro.</PrintText>
+        <PrintText id="PT0045" name="Itaru">Parfait♪ Parfait♪</PrintText>
+        <PrintText id="PT0046" name="Makoto's Mom">Eu pedi um parfait para você, então se comporte direitinho, tá?</PrintText>
+        <PrintText id="PT0047" name="Itaru">Tá!</PrintText>
+        <PrintText id="PT0048" name="Setsuna">Já lancei o pedido.</PrintText>
+        <PrintText id="PT0049" name="Noan">Ah, ótimo. Bom, já que terminou aqui, fica com o salão.</PrintText>
+        <PrintText id="PT0050" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0051" name="Noan">Aqueles idiotas que tentaram dar em cima da gente devem chegar logo, e eu não quero lidar com eles.</PrintText>
+        <PrintText id="PT0052" name="Setsuna">Eu também não quero lidar com eles...</PrintText>
+        <PrintText id="PT0053" name="Noan">Do que você está falando? Isso vai te ajudar a ficar mais à vontade com os clientes.</PrintText>
+        <PrintText id="PT0054" name="Setsuna">Ah... Entendi.</PrintText>
+        <PrintText id="PT0055" name="Noan">Ahaha. Continue assim.</PrintText>
+        <PrintText id="PT0056" name="Setsuna">Ah... Vou sim.</PrintText>
+        <PrintText id="PT0057" name="Noan">Acho que eles já chegaram.</PrintText>
+        <PrintText id="PT0058" name="Setsuna">Estou indo.</PrintText>
+        <PrintText id="PT0059" name="Noan">Tá bom~</PrintText>
+        <PrintText id="PT0060" name="Oruha">...Para ela ficar mais à vontade, é?</PrintText>
+        <PrintText id="PT0061" name="Noan">Não subestime o poder da sugestão.</PrintText>
+        <PrintText id="PT0062" name="Oruha">Noan, você é bem cruel por trás dessa pose de boazinha...</PrintText>
+        <PrintText id="PT0063" name="Noan">Eheh. É mesmo?</PrintText>
+        <PrintText id="PT0064" name="Setsuna">Ah, olá. Bem-vindo ao Radish.</PrintText>
+        <PrintText id="PT0065" name="Ryuji">Só eu por enquanto, mas meus amigos vão chegar depois, então me arruma uma mesa.</PrintText>
+        <PrintText id="PT0066" name="Setsuna">C-Claro... Um lugar numa mesa, ahn... Desculpa... humm...</PrintText>
+        <PrintText id="PT0067" name="Ryuji">Hã... O que foi com você? É novata?</PrintText>
+        <PrintText id="PT0068" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0069" name="Ryuji">Haha. Legal. Prazer. Você deve estar nervosa.</PrintText>
+        <PrintText id="PT0070" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0071" name="Ryuji">Boa sorte. Ah, parece que tem lugar no terraço. Posso sentar lá fora?</PrintText>
+        <PrintText id="PT0072" name="Ryuji">Ei, você é bonitinha. Quer tomar alguma coisa comigo? Conheço um lugar ótimo.</PrintText>
+        <PrintText id="PT0073" name="Setsuna">N-Não, obrigada... Vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0074" name="Ryuji">Tá. Aliás, qual é o seu nome? Kiyoura... Heh, qual é o seu primeiro nome?</PrintText>
+        <PrintText id="PT0075" name="Setsuna">E-Eu vou levar você até a mesa.</PrintText>
+        <PrintText id="PT0076" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0077" name="Setsuna">Se quer paquerar garotas, faça isso na praia.</PrintText>
+        <PrintText id="PT0078" name="Makoto's Mom">Com licença.</PrintText>
+        <PrintText id="PT0079" name="Setsuna">Ah... Sim.</PrintText>
+        <PrintText id="PT0080" name="Makoto's Mom">Tenho uma pergunta rápida, se não se importar.</PrintText>
+        <PrintText id="PT0081" name="Setsuna">Claro.</PrintText>
+        <PrintText id="PT0082" name="Makoto's Mom">O parfait vem em um combo com suco de laranja?</PrintText>
+        <PrintText id="PT0083" name="Setsuna">Não. O parfait é servido sozinho numa taça de parfait.</PrintText>
+        <PrintText id="PT0084" name="Makoto's Mom">Entendi...</PrintText>
+        <PrintText id="PT0085" name="Setsuna">Ahn... Posso fazer alguma coisa pela senhora?</PrintText>
+        <PrintText id="PT0086" name="Makoto's Mom">Então acho que esse suco de laranja foi um engano?</PrintText>
+        <PrintText id="PT0087" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0088" name="Itaru">Mm... mm...</PrintText>
+        <PrintText id="PT0089" name="Setsuna">Uau.</PrintText>
+        <PrintText id="PT0090" name="Makoto's Mom">O que eu faço...?</PrintText>
+        <PrintText id="PT0091" name="Setsuna">N-Nada. Não precisa fazer nada. Afinal, o erro foi meu...</PrintText>
+        <PrintText id="PT0092" name="Makoto's Mom">Oh?</PrintText>
+        <PrintText id="PT0093" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0094" name="Makoto's Mom">Bom, então tudo bem. Obrigada.</PrintText>
+        <PrintText id="PT0095" name="Setsuna">Imagina...</PrintText>
+        <PrintText id="PT0096" name="Setsuna">Então isso significa...</PrintText>
+        <PrintText id="PT0097" name="Kokoro">...</PrintText>
+        <PrintText id="PT0098" name="Setsuna">...Desculpa.</PrintText>
+        <PrintText id="PT0099" name="Kokoro">Tudo bem. Eu já enchi a barriga com a água que outra garçonete trouxe.</PrintText>
+        <PrintText id="PT0100" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0101" name="Kokoro">Você está mesmo encrencada, moça.</PrintText>
+        <PrintText id="PT0102" name="Setsuna">D-Desculpa...</PrintText>
+        <PrintText id="PT0103" name="Kokoro">Hmph!</PrintText>
+        <PrintText id="PT0104" name="Oruha">Kiyoura.</PrintText>
+        <PrintText id="PT0105" name="Setsuna">Uuh.</PrintText>
+        <PrintText id="PT0106" name="Noan">Bom, acho que não tem muito o que fazer.</PrintText>
+        <PrintText id="PT0107" name="Setsuna">Desculpa...</PrintText>
+        <PrintText id="PT0108" name="Oruha">Noan.</PrintText>
+        <PrintText id="PT0109" name="Noan">Acho que você ainda não está acostumada a trabalhar no salão.</PrintText>
+        <PrintText id="PT0110" name="Setsuna">É...</PrintText>
+        <PrintText id="PT0111" name="Oruha">Então...</PrintText>
+        <PrintText id="PT0112" name="Noan">Então, você pode ir limpar a frente do restaurante e depois voltar?</PrintText>
+        <PrintText id="PT0113" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0114" name="Noan">A rua na frente fica bem movimentada a esta hora. E algumas pessoas sem educação jogam lixo e sujam a entrada da loja.</PrintText>
+        <PrintText id="PT0115" name="Setsuna">Ah.</PrintText>
+        <PrintText id="PT0116" name="Noan">Acho que você dá conta disso.</PrintText>
+        <PrintText id="PT0117" name="Setsuna">Tá. Vou fazer isso.</PrintText>
+        <PrintText id="PT0118" name="Oruha">Noan, você não está pegando leve demais com ela?</PrintText>
+        <PrintText id="PT0119" name="Noan">Não acho.</PrintText>
+        <PrintText id="PT0120" name="Oruha">É mesmo?</PrintText>
+    </File>
+    <File name="Z1-I0-A01.ENG.ORS">
+        <PrintText id="PT0001" name="Oruha">Bem-vin— Kiyoura?!</PrintText>
+        <PrintText id="PT0002" name="Setsuna">S-Sim.</PrintText>
+        <PrintText id="PT0003" name="Oruha">Terminou de limpar?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não... Mas é impossível.</PrintText>
+        <PrintText id="PT0005" name="Oruha">O quê?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Tem carros demais e todo mundo fica olhando...</PrintText>
+        <PrintText id="PT0007" name="Oruha">Ah. Então era disso que a Noan estava falando.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0009" name="Oruha">Ah, nada.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Vou só trocar de roupa.</PrintText>
+        <PrintText id="PT0011" name="Oruha">O quê? Não pode.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">O quê?!</PrintText>
+        <PrintText id="PT0013" name="Oruha">Quando você limpa usando o nosso uniforme, isso também serve de propaganda para a loja.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0015" name="Oruha">Até quem passa de carro pode ficar com vontade de parar aqui da próxima vez.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">É, mas...</PrintText>
+        <PrintText id="PT0017" name="Oruha">Isso já aconteceu antes, sabia?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">..Tá bom.</PrintText>
+        <PrintText id="PT0019" name="Oruha">Agora vai lá fazer a sua limpeza e propaganda como uma boa garota.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Uuh... Tá bom.</PrintText>
+        <PrintText id="PT0021" name="Oruha">Ah, e não esquece de molhar a calçada quando terminar.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Tá.</PrintText>
+    </File>
+    <File name="Z1-I0-A02.ENG.ORS">
+        <PrintText id="PT0001" name="Noan">Kiyoura... O que aconteceu ali?</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Ahn... Houve um pequeno acidente...</PrintText>
+        <PrintText id="PT0003" name="Noan">Acidente?! Temos que chamar a polícia!</PrintText>
+        <PrintText id="PT0004" name="Setsuna">N-Não! É que—</PrintText>
+        <PrintText id="PT0005" name="Youko">O que houve?</PrintText>
+        <PrintText id="PT0006" name="Noan">Ah, Srta. Yoko. Temos um caso! Um assassinato!</PrintText>
+        <PrintText id="PT0007" name="Youko">O quêê?!</PrintText>
+        <PrintText id="PT0008" name="Noan">E a culpada é a Kiyoura!</PrintText>
+        <PrintText id="PT0009" name="Setsuna">Gyah! A-Ahn, não foi isso que eu quis dizer! Foi só um acidente!</PrintText>
+        <PrintText id="PT0010" name="Youko">Então é verdade que foi você que fez isso, Se-chan?!</PrintText>
+        <PrintText id="PT0011" name="Setsuna">Uuh... Tem mais coisa nisso...</PrintText>
+        <PrintText id="PT0012" name="Youko">Ela está... morta?</PrintText>
+        <PrintText id="PT0013" name="Setsuna">Acho que não...</PrintText>
+        <PrintText id="PT0014" name="Inori">Uuh...</PrintText>
+        <PrintText id="PT0015" name="Youko">Ah.</PrintText>
+        <PrintText id="PT0016" name="Noan">Ela está viva.</PrintText>
+        <PrintText id="PT0017" name="Youko">Agora vamos fazer um curativo nela.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Ah, é verdade.</PrintText>
+        <PrintText id="PT0019" name="Noan">Vou voltar.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Auu...</PrintText>
+        <PrintText id="PT0021" name="Youko">Você também, Se-chan.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Hã... Mas—</PrintText>
+        <PrintText id="PT0023" name="Youko">Eu vou cuidar dela.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É, mas... a culpa foi minha, então...</PrintText>
+        <PrintText id="PT0025" name="Youko">Se for algo sério, vamos ter que chamar uma ambulância. Mesmo que não seja, como responsável, eu preciso pedir desculpas a ela.</PrintText>
+        <PrintText id="PT0026" name="Setsuna">...Tá bom.</PrintText>
+        <PrintText id="PT0027" name="Youko">Então deixa comigo.</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Tá.</PrintText>
+    </File>
+    <File name="Z1-I0-A03.ENG.ORS">
+        <PrintText id="PT0001" name="Oruha">Ah, um assassinato.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">N-Não!</PrintText>
+        <PrintText id="PT0003" name="Oruha">Então armaram para você?</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Não armaram para mim... foi um mal-entendido, não, um acidente.</PrintText>
+        <PrintText id="PT0005" name="Oruha">Bom, você vai ter que trabalhar duro para limpar o seu nome.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">O que é isso...?</PrintText>
+        <PrintText id="PT0007" name="Oruha">A mesa nove é toda sua. Vou fazer uma pausa.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">...Tá bom.</PrintText>
+    </File>
+    <File name="Z1-I0-A04.ENG.ORS">
+        <PrintText id="PT0001" name="Youko">Bom.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Haa...</PrintText>
+        <PrintText id="PT0003" name="Youko">Fica bem em você, Se-chan.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Fica? Ahn... e isto aqui?</PrintText>
+        <PrintText id="PT0005" name="Youko">O que tem de errado?</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Meu peito está... muito exposto.</PrintText>
+        <PrintText id="PT0007" name="Youko">É fofo.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Não, pode até ser fofo, mas...</PrintText>
+        <PrintText id="PT0009" name="Youko">Fica bem em você.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">Não, mas o meu peito não preenche direito...</PrintText>
+        <PrintText id="PT0011" name="Youko">Então colocamos enchimento? Acho que tínhamos alguns bojos guardados no estoque...</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Não. Está bom assim.</PrintText>
+        <PrintText id="PT0013" name="Youko">Ufufu. ...Obrigada mesmo assim. A Sekai deve ter insistido bastante.</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0015" name="Youko">Se fosse tão fácil te convencer, tenho certeza de que você estaria trabalhando aqui desde o começo das férias de verão.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Hã...</PrintText>
+        <PrintText id="PT0017" name="Youko">Ou você estava ajudando sua mãe?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Não... Eu só não gosto muito de trabalhos de verão.</PrintText>
+        <PrintText id="PT0019" name="Youko">Entendi. Desculpa então.</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Tudo bem, eu já decidi fazer isso.</PrintText>
+        <PrintText id="PT0021" name="Youko">Ufufu. Bom, obrigada.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Uuh...</PrintText>
+    </File>
+    <File name="Z1-I0-A05.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Muito obrigada.</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Fuu...</PrintText>
+        <PrintText id="PT0003" name="Oruha">Kiyoura, já está quase na hora de fechar.</PrintText>
+        <PrintText id="PT0004" name="Setsuna">Hã? Ainda não está um pouco cedo demais?</PrintText>
+        <PrintText id="PT0005" name="Noan">Ah, tudo bem. A Srta. Yoko nem está aqui agora mesmo.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Ah... Ela está no hospital, não é?</PrintText>
+        <PrintText id="PT0007" name="Noan">Sei lá. Aquela garota também sumiu, então talvez.</PrintText>
+        <PrintText id="PT0008" name="Setsuna">Entendi...</PrintText>
+        <PrintText id="PT0009" name="Oruha">Afinal, eles têm um necrotério.</PrintText>
+        <PrintText id="PT0010" name="Setsuna">O quê—!</PrintText>
+        <PrintText id="PT0011" name="Noan">Oruha, isso passou dos limites. Não se preocupa, ela estava acordada e conversando com a Srta. Yoko mais cedo.</PrintText>
+        <PrintText id="PT0012" name="Setsuna">Sobre o que elas estavam conversando?</PrintText>
+        <PrintText id="PT0013" name="Noan">Sei lá. Por que você não pergunta para a Srta. Yoko amanhã?</PrintText>
+        <PrintText id="PT0014" name="Setsuna">Eu só vou ficar aqui hoje...</PrintText>
+        <PrintText id="PT0015" name="Noan">Oh? Sério?</PrintText>
+        <PrintText id="PT0016" name="Setsuna">A Sekai volta a partir de amanhã.</PrintText>
+        <PrintText id="PT0017" name="Noan">Hmm, sério?</PrintText>
+        <PrintText id="PT0018" name="Setsuna">Sim.</PrintText>
+        <PrintText id="PT0019" name="Oruha">Bom, tenho certeza de que a Srta. Yoko vai dar um jeito nisso para você.</PrintText>
+        <PrintText id="PT0020" name="Noan">Enterrar as provas!</PrintText>
+        <PrintText id="PT0021" name="Oruha">Uwah.</PrintText>
+        <PrintText id="PT0022" name="Setsuna">Haha. É, sei.</PrintText>
+        <PrintText id="PT0023" name="Noan">Acho que já devíamos ir para casa.</PrintText>
+        <PrintText id="PT0024" name="Setsuna">É.</PrintText>
+        <PrintText id="PT0025" name="Oruha">Hã?</PrintText>
+        <PrintText id="PT0026" name="Setsuna">O quê?</PrintText>
+        <PrintText id="PT0027" name="Oruha">A limpeza fica com você, Kiyoura.</PrintText>
+        <PrintText id="PT0028" name="Noan">Uma velha chata reclamou hoje que a varanda estava suja.</PrintText>
+        <PrintText id="PT0029" name="Setsuna">Hã.</PrintText>
+        <PrintText id="PT0030" name="Noan">Pelo menos faça isso. Tenho certeza de que a Srta. Yoko vai te perdoar um pouco se fizer.</PrintText>
+        <PrintText id="PT0031" name="Setsuna">Tá.</PrintText>
+        <PrintText id="PT0032" name="Oruha">Bom, se cuida.</PrintText>
+        <PrintText id="PT0033" name="Noan">Tchau.</PrintText>
+    </File>
+    <File name="Z1-I0-B00.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Uah...</PrintText>
+        <PrintText id="PT0002" name="Driver A">Ei, olha aquilo.</PrintText>
+        <PrintText id="PT0003" name="Passenger A">Uau, o quê?</PrintText>
+        <PrintText id="PT0004" name="Driver A">Aposto que ela é daquele restaurante ali.</PrintText>
+        <PrintText id="PT0005" name="Passenger A">Que uniforme.</PrintText>
+        <PrintText id="PT0006" name="Setsuna">Ah...</PrintText>
+        <PrintText id="PT0007" name="Passenger B">Uau, olha só.</PrintText>
+        <PrintText id="PT0008" name="Passenger C">Legal.</PrintText>
+        <PrintText id="PT0009" name="Driver B">É, isso aí é coisa boa.</PrintText>
+        <PrintText id="PT0010" name="Passenger B">Quer passar lá?</PrintText>
+        <PrintText id="PT0011" name="Passenger C">Da próxima vez.</PrintText>
+        <PrintText id="PT0012" name="Driver B">Radish, hein... Beleza, vou ter que lembrar disso.</PrintText>
+        <PrintText id="PT0013" name="Passenger B">Hahaha.</PrintText>
+        <PrintText id="PT0014" name="Driver C">Uau, o que é aquilo?</PrintText>
+        <PrintText id="PT0015" name="Passenger D">Que horror.</PrintText>
+        <PrintText id="PT0016" name="Driver C">Mas acho que ela é bonitinha.</PrintText>
+        <PrintText id="PT0017" name="Passenger D">É, mas... está tão exposta que parece que vai acabar mostrando tudo.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">N-Não consigo.</PrintText>
+    </File>
+    <File name="Z1-I0-B01.ENG.ORS">
+        <PrintText id="PT0001" name="Setsuna">Uuuh...</PrintText>
+        <PrintText id="PT0002" name="Setsuna">Isso é tão constrangedor.</PrintText>
+        <PrintText id="PT0003" name="Inori">Uuh... Que calor... Água...</PrintText>
+        <PrintText id="PT0004" name="Setsuna">E-Eu devia só me apressar, molhar a calçada e voltar para dentro... É.</PrintText>
+        <PrintText id="PT0005" name="Ryuji">Sai comigo amanhã~</PrintText>
+        <PrintText id="PT0006" name="Tohma">Hehe, ela te odeia, cara.</PrintText>
+        <PrintText id="PT0007" name="Ryuji">Ela só é tímida.</PrintText>
+        <PrintText id="PT0008" name="Ryuji">Ah. Ahn... era Kiyoura, certo?</PrintText>
+        <PrintText id="PT0009" name="Setsuna">Hã?</PrintText>
+        <PrintText id="PT0010" name="Ryuji">Até mais!</PrintText>
+        <PrintText id="PT0011" name="Ryuji">Ahaha.</PrintText>
+        <PrintText id="PT0012" name="Tohma">Hahaha.</PrintText>
+        <PrintText id="PT0013" name="Setsuna">Hyaa?!</PrintText>
+        <PrintText id="PT0014" name="Setsuna">~~~!</PrintText>
+        <PrintText id="PT0015" name="Setsuna">Ugh, eu odeio isso.</PrintText>
+        <PrintText id="PT0016" name="Setsuna">Eep?!</PrintText>
+        <PrintText id="PT0017" name="Inori">Bwah.</PrintText>
+        <PrintText id="PT0018" name="Setsuna">O-O quê?</PrintText>
+        <PrintText id="PT0019" name="Inori">Eu não lembro de ter pedido para você jogar água em mim!</PrintText>
+        <PrintText id="PT0020" name="Setsuna">Aaah, d-desculpa mesmo!!</PrintText>
+        <PrintText id="PT0021" name="Inori">Acho que posso te perdoar...</PrintText>
+        <PrintText id="PT0022" name="Inori">Ah!</PrintText>
+        <PrintText id="PT0023" name="Setsuna">Sim?</PrintText>
+        <PrintText id="PT0024" name="Inori">Emergência, abaixa!</PrintText>
+        <PrintText id="PT0025" name="Setsuna">O-O quê...?</PrintText>
+        <PrintText id="PT0026" name="Setsuna">Emergência... A-Ahn?</PrintText>
+        <PrintText id="PT0027" name="Setsuna">I-Isso está meio desconfortável.</PrintText>
+        <PrintText id="PT0028" name="Setsuna">Por favor, sai de cima de mim.</PrintText>
+        <PrintText id="PT0029" name="Inori">Agora eu não posso.</PrintText>
+        <PrintText id="PT0030" name="Setsuna">Ah! Ei... Não me puxa assim, você vai...</PrintText>
+        <PrintText id="PT0031" name="Kazuha">Oh, aquela não é uma das garotas do Radish...?</PrintText>
+        <PrintText id="PT0032" name="Karen">Hã? O quê?</PrintText>
+        <PrintText id="PT0033" name="Inori">Eep!</PrintText>
+        <PrintText id="PT0034" name="Setsuna">Ahh!</PrintText>
+        <PrintText id="PT0035" name="Karen">Uau!</PrintText>
+        <PrintText id="PT0036" name="Futaba">Oh, meu Deus.</PrintText>
+        <PrintText id="PT0037" name="Kazuha">Kyaa.</PrintText>
+        <PrintText id="PT0038" name="Setsuna">~~~~~~!!!</PrintText>
+        <PrintText id="PT0039" name="Setsuna">Hiyah!</PrintText>
+        <PrintText id="PT0040" name="Inori">Ah!</PrintText>
+        <PrintText id="PT0041" name="Inori">Não...</PrintText>
+        <PrintText id="PT0042" name="Inori">Ngyuu.</PrintText>
+    </File>
+</ORSData>
