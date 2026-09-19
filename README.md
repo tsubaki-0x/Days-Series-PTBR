@@ -1,3 +1,8 @@
+<img width="1672" height="941" alt="suzu" src="https://github.com/user-attachments/assets/81a83a2f-29df-4a55-addd-7fb3a44ab4b5" />
+
+
+
+
 # Days Series — Traduções PT-BR
 
 Projeto independente de tradução para **português brasileiro** de títulos da série *Days* da 0verflow.
