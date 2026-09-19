@@ -1,20 +1,20 @@
-# Arquivos proprietários / entradas locais
-ORIGINAL/Script/
-ORIGINAL/*.GPK
-ORIGINAL/*.gpk
+# Entradas locais / proprietárias de cada jogo
+**/ORIGINAL/Script/
+**/ORIGINAL/*.GPK
+**/ORIGINAL/*.gpk
 
 # XML inglês gerado localmente
-XML/ORIGINAL_EN/*.xml
+**/XML/ORIGINAL_EN/*.xml
 
 # Saídas geradas
-BUILD/*
-!BUILD/README.md
-OUTPUT/*
-!OUTPUT/README.md
+**/BUILD/*
+!**/BUILD/README.md
+**/OUTPUT/*
+!**/OUTPUT/README.md
 
 # Assets locais auxiliares do System
-SYSTEM/*
-!SYSTEM/README.md
+**/SYSTEM/*
+!**/SYSTEM/README.md
 
 # Arquivos de jogo e pacotes grandes
 *.GPK

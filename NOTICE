@@ -1,7 +1,7 @@
-SchoolDaysHQ-PTBR
+Days-Series-PTBR
 
-This repository contains modifications and adaptations for a Brazilian Portuguese
-translation workflow for School Days HQ.
+This repository contains modifications and adaptations for Brazilian Portuguese
+translation workflows for games in the Days series.
 
 Portions of the tooling are based on or derived from:
 
@@ -11,8 +11,9 @@ Portions of the tooling are based on or derived from:
 
 The upstream project is licensed under the Apache License, Version 2.0.
 Modified files in this repository include changes for PT-BR conversion,
-validation, rebuilding, repacking and debugging workflows.
+validation, rebuilding, repacking, dynamic folder discovery, debugging and
+support for multiple compatible STK/GPK variants.
 
-School Days HQ and its original game assets are not covered by this license.
-All rights to the game and its original content belong to their respective
-rights holders.
+School Days HQ, Shiny Days and their original game assets are not covered by
+this license. All rights to the games and their original content belong to
+their respective rights holders.
