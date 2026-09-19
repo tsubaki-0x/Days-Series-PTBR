@@ -1,3 +1,8 @@
+<img width="960" height="540" alt="104937" src="https://github.com/user-attachments/assets/072bbb42-1c77-4c46-b96a-02b6dcbac4bf" />
+
+
+
+
 # Shiny Days — Tradução PT-BR
 
 Tradução brasileira não oficial de **Shiny Days** para PC.
