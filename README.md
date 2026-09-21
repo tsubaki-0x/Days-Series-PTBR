@@ -64,28 +64,6 @@ Pacote:
 CrossDays_PTBR_v1.0.zip
 ```
 
-[Consulte a página completa do projeto Cross Days.](./CrossDays/)
-
-### Instalação do jogo
-
-Para quem precisar de uma referência visual para instalar e preparar o Cross Days, utilize o tutorial abaixo:
-
-**Tutorial de instalação:**  
-https://www.youtube.com/watch?v=JdQxf-rQjSU
-
-> **Assista somente de 00:00 até 05:24.**
->
-> Ao chegar em **05:24**, pare de seguir o vídeo. A partir desse ponto, não aplique outro patch de tradução mostrado no tutorial.
-
-Depois disso:
-
-1. Abra a pasta onde o **Cross Days** foi instalado.
-2. Extraia o conteúdo de `CrossDays_PTBR_v1.0.zip` diretamente nessa pasta.
-3. Confirme a substituição dos arquivos quando solicitado.
-4. Inicie o jogo normalmente pela versão localizada incluída no patch.
-
-O tutorial acima é apenas uma referência para a preparação do jogo. Este projeto **não distribui Cross Days**; utilize uma cópia obtida legalmente.
-
 ### Créditos especiais — JNC / Juan Ochoa
 
 O patch de Cross Days em português brasileiro **só foi possível graças ao trabalho original da JNC**.
