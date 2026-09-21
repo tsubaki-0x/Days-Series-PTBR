@@ -12,7 +12,7 @@ Este repositório funciona como um hub único para as traduções mantidas por *
 |---|---|---|
 | [School Days HQ](./SchoolDaysHQ/) | Tradução PT-BR concluída | JAST USA **v1.02** |
 | [Shiny Days](./ShinyDays/) | Tradução PT-BR concluída | **1.01e ver2**, com patch oficial da JAST aplicado |
-| Cross Days | Tradução PT-BR concluída | **v1.00b** |
+| [Cross Days](./CrossDays/) | Tradução PT-BR concluída | **v1.00b** |
 
 ---
 
@@ -63,6 +63,8 @@ Pacote:
 ```text
 CrossDays_PTBR_v1.0.zip
 ```
+
+[Consulte a página completa do projeto Cross Days.](./CrossDays/)
 
 ### Instalação do jogo
 
