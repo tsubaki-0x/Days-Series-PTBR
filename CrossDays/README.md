@@ -1,3 +1,7 @@
+<img width="1920" height="1200" alt="130996" src="https://github.com/user-attachments/assets/a6f82602-c0c5-479f-a31b-74a4a25acaa0" />
+
+
+
 # Cross Days — Tradução PT-BR
 
 Tradução brasileira não oficial de **Cross Days** para PC.
