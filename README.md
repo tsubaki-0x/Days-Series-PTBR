@@ -64,30 +64,6 @@ Pacote:
 CrossDays_PTBR_v1.0.zip
 ```
 
-### Créditos especiais — JNC / Juan Ochoa
-
-O patch de Cross Days em português brasileiro **só foi possível graças ao trabalho original da JNC**.
-
-A JNC realizou o trabalho que estabeleceu a base de localização utilizada por este projeto, incluindo os arquivos adaptados, interface e recursos necessários para que Cross Days pudesse receber traduções em outros idiomas.
-
-O projeto PT-BR não pretende substituir, ocultar ou tomar crédito pelo trabalho original. Pelo contrário, esta versão existe como uma adaptação em português brasileiro construída sobre essa base.
-
-**Vídeo do projeto original da JNC:**  
-https://www.youtube.com/watch?v=KFDCPHjTN7I
-
-**Cross Days Script Tool — pacote original da JNC:**  
-https://www.mediafire.com/file/s84yh4sqkns35ss/CrossDays+Script+Tool+Complete+Package.zip
-
-Se você tiver interesse em conhecer a origem da base utilizada pelo patch, conferir o trabalho original ou estudar o projeto da JNC, os links acima são a referência recomendada.
-
-**Créditos de Cross Days:**
-
-- **JNC / Juan Ochoa** — projeto original de localização, interface, arquivos-base e recursos que tornaram esta adaptação possível.
-- **SUZU / tsubaki-0x** — tradução completa do script e dos diálogos para português brasileiro.
-- **0verflow** — desenvolvimento e propriedade intelectual original de Cross Days.
-
----
-
 ## Downloads
 
 Os pacotes finais são destinados à seção **Releases** do repositório, evitando a distribuição de builds pelo histórico Git.
