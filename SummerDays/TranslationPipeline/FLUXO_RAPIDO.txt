@@ -1,0 +1,21 @@
+SUMMER DAYS PT-BR - FLUXO FINAL
+==============================
+
+SCRIPT / DIALOGOS
+-----------------
+1. Coloque o rUGP.rio ORIGINAL em SCRIPT\ENTRADA\rUGP.rio
+2. Execute SCRIPT\00_VERIFICAR_ORIGINAL.bat
+3. Execute SCRIPT\01_EXTRAIR_JSONS.bat
+4. Execute SCRIPT\02_GERAR_XMLS_PARA_TRADUCAO.bat
+5. Traduza somente <translation> nos 5 XMLs:
+   - CENAS_01.xml
+   - CENAS_02.xml
+   - CENAS_03.xml
+   - CENAS_04.xml
+   - TEXTOS_COMPARTILHADOS.xml
+6. Execute SCRIPT\03_VALIDAR_XMLS_FINAL.bat
+7. Execute SCRIPT\04_IMPORTAR_XMLS_PARA_JSONS.bat
+8. Execute SCRIPT\05_VALIDAR_PROJETO_STAGE8C.bat
+9. Execute SCRIPT\06_REPACK_RUGP_RIO.bat
+10. Resultado: SCRIPT\SAIDA\rUGP.rio
+11. Opcional: SCRIPT\07_INSTALAR_NO_JOGO.bat

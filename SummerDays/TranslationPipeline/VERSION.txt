@@ -1,0 +1,6 @@
+Summer Days PT-BR — Translation Pipeline
+Build: 2026-09-24
+Target: Summer Days japonês / rUGP 5.7
+Script backend: Stage 8C variable-length
+XML interface: 5 XMLs / 16.078 translation units
+Expected source SHA-256: 91c001143e37ff7659f286d97c33c02a8e65d075a3a68c4ca6573d3ec4426d51

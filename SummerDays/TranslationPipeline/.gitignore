@@ -1,0 +1,7 @@
+SCRIPT/ENTRADA/rUGP.rio
+SCRIPT/PROJETO_JSON/
+SCRIPT/XML_PARA_TRADUZIR/
+SCRIPT/SAIDA/
+SCRIPT/fonte/dialog_ptbr_solid.rfr
+**/__pycache__/
+*.pyc
