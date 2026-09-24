@@ -4,15 +4,16 @@
 
 Projeto independente de tradução para **português brasileiro** de títulos da série *Days* da 0verflow.
 
-Este repositório funciona como um hub único para as traduções mantidas por **SUZU / tsubaki-0x**, reunindo informações, arquivos e referências de cada projeto em um só lugar.
+Este repositório funciona como um hub único para as traduções mantidas por **SUZU / tsubaki-0x**, reunindo o estado, a compatibilidade, a instalação e a documentação técnica de cada projeto.
 
 ## Projetos
 
-| Jogo | Status | Base compatível |
-|---|---|---|
-| [School Days HQ](./SchoolDaysHQ/) | Tradução PT-BR concluída | JAST USA **v1.02** |
-| [Shiny Days](./ShinyDays/) | Tradução PT-BR concluída | **1.01e ver2**, com patch oficial da JAST aplicado |
-| [Cross Days](./CrossDays/) | Tradução PT-BR concluída | **v1.00b** |
+| Jogo | Status | Base compatível | Página |
+|---|---|---|---|
+| School Days HQ | Tradução PT-BR concluída | JAST USA **v1.02** | [Projeto](./SchoolDaysHQ/) |
+| Shiny Days | Tradução PT-BR concluída | **1.01e ver2**, com patch oficial da JAST | [Projeto](./ShinyDays/) |
+| Cross Days | Tradução PT-BR concluída | **v1.00b** | [Projeto](./CrossDays/) |
+| Summer Days | Script PT-BR concluído e pipeline técnica validada; projeto em finalização | Japonês / **rUGP 5.7** | [Projeto](./SummerDays/) |
 
 ---
 
@@ -22,13 +23,9 @@ Tradução brasileira completa dos diálogos e escolhas de **School Days HQ**.
 
 **Versão compatível:** JAST USA **v1.02**.
 
-O jogo deve estar instalado e atualizado para a versão correta antes da aplicação do patch. Esta tradução não é compatível com outras edições sem confirmação específica.
+A pipeline trabalha com ORS/XML, repack de 'Script.GPK' e patch de fonte em 'System.GPK'.
 
-Pacote recomendado:
-
-```text
-SchoolDaysHQ_PTBR_v1.0.zip
-```
+Documentação completa: [SchoolDaysHQ/README.md](./SchoolDaysHQ/README.md).
 
 ---
 
@@ -40,11 +37,7 @@ Tradução brasileira completa de **Shiny Days**.
 
 A tradução está completa. Existem pequenos problemas visuais conhecidos em algumas telas da interface, como Save/Load e Opções, mas eles não impedem a jogatina.
 
-Pacote recomendado:
-
-```text
-ShinyDays_PTBR_v1.0_1.01e-ver2.zip
-```
+Documentação completa: [ShinyDays/README.md](./ShinyDays/README.md).
 
 ---
 
@@ -56,25 +49,85 @@ Tradução brasileira completa do **script e dos diálogos de Cross Days**.
 
 O patch PT-BR foi construído sobre a base de localização preparada originalmente por **JNC / Juan Ochoa**. O trabalho de **SUZU / tsubaki-0x** nesta versão foi a tradução integral do script e dos diálogos para português brasileiro.
 
-A interface e os demais arquivos utilizados como base para tornar a localização possível pertencem ao trabalho original da **JNC**, que deve receber o devido crédito por essa estrutura.
+Documentação completa: [CrossDays/README.md](./CrossDays/README.md).
 
-Pacote:
+---
 
-```text
-CrossDays_PTBR_v1.0.zip
-```
+## Summer Days
+
+O projeto de **Summer Days** exigiu uma pipeline própria porque a edição japonesa confirmada usa **rUGP 5.7 / CRio**, e não o mesmo formato GPK dos projetos School Days HQ e Shiny Days.
+
+Estado consolidado:
+
+- 'rUGP.rio' identificado como o contêiner do script principal;
+- 'main.rsx / CrUAVMScript' identificado como o script efetivo;
+- **16.078 unidades únicas de tradução** extraídas;
+- **21.614 ocorrências de texto** organizadas em **1.095 cenas**;
+- **1.546 unidades compartilhadas** entre cenas;
+- interface de tradução final em **5 XMLs**;
+- repack **Stage 8C** com strings de tamanho variável validado;
+- **16.078 / 16.078** traduções presentes no projeto completo;
+- escolhas visíveis tratadas como PNGs no contêiner 'SEL';
+- suporte PT-BR por **CP932 + EUDC** para 28 glifos extras;
+- pipeline CRio de assets validada com round-trip integral e repack real em jogo.
+
+Fluxo final do script:
+
+~~~text
+rUGP.rio original
+    ↓
+extrair Stage 8 → JSONs de cenas
+    ↓
+gerar 5 XMLs de tradução
+    ↓
+traduzir somente <translation>
+    ↓
+validar XMLs
+    ↓
+importar XML → JSON
+    ↓
+validar Stage 8C
+    ↓
+reconstruir string pool + realocar refs 0x14
+    ↓
+rUGP.rio PT-BR
+~~~
+
+A tradução de assets usa um fluxo independente:
+
+~~~text
+CRio original em EXE\rUGP.rio.Op
+    ↓
+extract
+    ↓
+editar workspace
+    ↓
+validate contra o MESMO original
+    ↓
+repack
+    ↓
+teste no jogo
+~~~
+
+Toda a pipeline, as regras de encoding, a arquitetura Stage 8C, os hashes de referência, o fluxo 'SEL', as validações e os números canônicos estão documentados em:
+
+**[SummerDays/README.md](./SummerDays/README.md)**
+
+---
 
 ## Downloads
 
-Os pacotes finais são destinados à seção **Releases** do repositório, evitando a distribuição de builds pelo histórico Git.
+Os pacotes finais publicados são destinados à seção **Releases** do repositório, evitando a distribuição de builds grandes pelo histórico Git.
 
-Padrão de nomes:
+Padrão atual:
 
-```text
+~~~text
 SchoolDaysHQ_PTBR_v1.0.zip
 ShinyDays_PTBR_v1.0_1.01e-ver2.zip
 CrossDays_PTBR_v1.0.zip
-```
+~~~
+
+O projeto Summer Days está documentado neste repositório enquanto o empacotamento/revisão final é concluído; este README não inventa um nome de release antes de ele existir.
 
 ## Aviso
 
@@ -100,6 +153,8 @@ https://www.youtube.com/watch?v=KFDCPHjTN7I
 
 Pacote original:  
 https://www.mediafire.com/file/s84yh4sqkns35ss/CrossDays+Script+Tool+Complete+Package.zip
+
+Para **Summer Days**, a pipeline Stage 8/Stage 8C e a engenharia reversa CRio foram desenvolvidas especificamente para a edição japonesa **rUGP 5.7** e documentadas separadamente no projeto.
 
 ## Uso de IA
 
