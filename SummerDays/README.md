@@ -25,6 +25,20 @@ SHA-256:
 
 Não use o patch ou a pipeline sobre outra revisão sem validação específica.
 
+## Download do patch
+
+Abra a seção **Releases** do repositório:
+
+https://github.com/tsubaki-0x/Days-Series-PTBR/releases
+
+Na release de **Summer Days — Tradução PT-BR v1.0**, baixe o arquivo:
+
+```text
+SummerDays_PTBR_v1.0_rUGP5.7.zip
+```
+
+Não é necessário baixar o código-fonte do repositório para instalar a tradução; para jogar, use o ZIP do patch publicado em Releases. A pasta `TranslationPipeline/` é destinada a quem deseja reproduzir ou modificar a tradução.
+
 ## Nome do patch
 
 O pacote PT-BR segue o padrão:
