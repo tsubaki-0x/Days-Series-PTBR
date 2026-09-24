@@ -1,3 +1,6 @@
+<img width="500" height="711" alt="Scd_renupack" src="https://github.com/user-attachments/assets/f111d0c0-e5dd-4290-b7c9-e6432844843b" />
+
+
 # Summer Days — Tradução PT-BR
 
 Tradução brasileira não oficial de **Summer Days** para PC, desenvolvida por **SUZU / tsubaki-0x**.
