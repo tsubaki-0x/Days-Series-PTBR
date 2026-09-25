@@ -14,6 +14,7 @@ Este repositório funciona como um hub único para as traduções mantidas por *
 | [Shiny Days](./ShinyDays/) | Tradução PT-BR concluída | **1.01e ver2**, com patch oficial da JAST aplicado |
 | [Cross Days](./CrossDays/) | Tradução PT-BR concluída | **v1.00b** |
 | [Summer Days](./SummerDays/) | Tradução PT-BR concluída | Japonês / **rUGP 5.7** |
+| [Island Days](./IslandDays/) | Tradução PT-BR concluída | **Nintendo 3DS** |
 
 ---
 
@@ -75,6 +76,7 @@ Pacote:
 
 ```text
 SummerDays_PTBR_v1.0_rUGP5.7.zip
+IslandDays_PTBR_v1.0_3DS.zip
 ```
 
 A página do projeto explica:
@@ -90,6 +92,35 @@ A documentação de engenharia reversa completa foi concentrada no **Days ModToo
 Página do projeto:
 
 **[SummerDays/README.md](./SummerDays/README.md)**
+
+---
+
+## Island Days
+
+Tradução brasileira completa de **Island Days** para **Nintendo 3DS**.
+
+Pacote:
+
+```text
+IslandDays_PTBR_v1.0_3DS.zip
+```
+
+A página do projeto explica:
+
+- instalação no Luma3DS e no Azahar;
+- escopo do patch completo;
+- Title ID validado `0004000000120800`;
+- pipeline pública de **diálogos/script**;
+- edição dos 281 XMLs;
+- limites de largura, 3 linhas, 136 bytes e choices de 22 caracteres;
+- round-trip validado de 281/281 scripts;
+- geração de RomFS parcial e final.
+
+A pipeline pública de Island Days é focada em **diálogos e choices estáticas do script**. Interface, batalha, tips, nameplates, choices dinâmicas do ExeFS e `code.ips` pertencem ao patch completo e não são gerados por essa ferramenta.
+
+Página do projeto:
+
+**[IslandDays/README.md](./IslandDays/README.md)**
 
 ## Downloads
 
@@ -129,7 +160,9 @@ https://www.youtube.com/watch?v=KFDCPHjTN7I
 Pacote original:  
 https://www.mediafire.com/file/s84yh4sqkns35ss/CrossDays+Script+Tool+Complete+Package.zip
 
-Para **Summer Days**, a pipeline Stage 8/Stage 8C foi desenvolvida especificamente para a edição japonesa **rUGP 5.7**. Os arquivos públicos da pipeline ficam dentro da própria página de projeto.
+Para **Summer Days**, a pipeline Stage 8/Stage 8C foi desenvolvida especificamente para a edição japonesa **rUGP 5.7**. Os arquivos públicos da pipeline ficam diretamente na própria página de projeto.
+
+Para **Island Days**, a pipeline pública foi desenvolvida especificamente para o corpus `Script/script_j` da versão Nintendo 3DS validada neste projeto. Ela cobre extração para XML, validação, round-trip e reconstrução do RomFS de diálogos.
 
 ## Uso de IA
 

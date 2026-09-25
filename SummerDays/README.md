@@ -40,7 +40,7 @@ Na release de **Summer Days — Tradução PT-BR v1.0**, baixe o arquivo:
 SummerDays_PTBR_v1.0_rUGP5.7.zip
 ```
 
-Não é necessário baixar o código-fonte do repositório para instalar a tradução; para jogar, use o ZIP do patch publicado em Releases. A pasta `TranslationPipeline/` é destinada a quem deseja reproduzir ou modificar a tradução.
+Não é necessário baixar o código-fonte do repositório para instalar a tradução; para jogar, use o ZIP do patch publicado em Releases. A pasta `SCRIPT/` e os arquivos auxiliares desta página são destinados a quem deseja reproduzir ou modificar a tradução.
 
 ## Nome do patch
 
@@ -144,9 +144,11 @@ TITLE
 
 ## Pipeline final de tradução
 
-Os arquivos públicos da pipeline ficam em:
+Os arquivos públicos da pipeline ficam diretamente nesta página do projeto. O fluxo principal está em:
 
-**[TranslationPipeline/](./TranslationPipeline/)**
+**[SCRIPT/](./SCRIPT/)**
+
+A documentação específica da pipeline também pode ser consultada em **[PIPELINE.md](./PIPELINE.md)**. Não existe mais uma pasta intermediária `TranslationPipeline/`.
 
 O fluxo foi feito para que a pessoa forneça o próprio `rUGP.rio` original e gere localmente todo o projeto de tradução.
 
@@ -162,7 +164,7 @@ O fluxo foi feito para que a pessoa forneça o próprio `rUGP.rio` original e ge
 Coloque o original em:
 
 ```text
-TranslationPipeline\SCRIPT\ENTRADA\rUGP.rio
+SCRIPT\ENTRADA\rUGP.rio
 ```
 
 Depois execute na ordem:

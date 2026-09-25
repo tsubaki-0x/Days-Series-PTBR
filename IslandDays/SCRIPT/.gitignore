@@ -1,0 +1,7 @@
+OUTPUT/
+REPORTS/
+XML_PARA_TRADUZIR/
+INPUT/romfs/*
+!INPUT/romfs/COLOQUE_ROMFS_AQUI.txt
+__pycache__/
+*.pyc

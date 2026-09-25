@@ -1,0 +1,16 @@
+Coloque aqui o RomFS extraído da sua própria cópia de Island Days.
+
+Estrutura mínima esperada:
+
+romfs\
+├── Layout\
+│   └── common.arc
+└── Script\
+    └── script_j\
+        ├── ev_pr000.txt
+        ├── namelist.txt
+        ├── 00Common\
+        ├── 01SK\
+        └── ...
+
+A pipeline não inclui arquivos originais do jogo.
