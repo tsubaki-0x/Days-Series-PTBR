@@ -1,3 +1,6 @@
+
+<img width="1280" height="1170" alt="Screenshot_3" src="https://github.com/user-attachments/assets/1316f8ad-2737-4a08-82ce-5d96965023e2" />
+
 # Island Days — Tradução PT-BR
 
 Tradução brasileira não oficial de **Island Days** para **Nintendo 3DS**, desenvolvida por **SUZU / tsubaki-0x**.
