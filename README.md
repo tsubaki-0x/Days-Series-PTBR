@@ -89,10 +89,6 @@ A página do projeto explica:
 
 A documentação de engenharia reversa completa foi concentrada no **Days ModToolkit**.
 
-Página do projeto:
-
-**[SummerDays/README.md](./SummerDays/README.md)**
-
 ---
 
 ## Island Days
@@ -118,9 +114,6 @@ A página do projeto explica:
 
 A pipeline pública de Island Days é focada em **diálogos e choices estáticas do script**. Interface, batalha, tips, nameplates, choices dinâmicas do ExeFS e `code.ips` pertencem ao patch completo e não são gerados por essa ferramenta.
 
-Página do projeto:
-
-**[IslandDays/README.md](./IslandDays/README.md)**
 
 ## Downloads
 
