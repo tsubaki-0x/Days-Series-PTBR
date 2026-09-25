@@ -65,17 +65,26 @@ O Title ID validado é:
 SD:/luma/titles/0004000000120800/
 ```
 
-A estrutura final deve manter o `romfs` do patch e o patch de código correspondente, conforme fornecidos na release.
+O ZIP da tradução contém duas pastas principais:
+
+```text
+romfs/
+exefs/
+```
+
+Copie **as duas pastas** para o diretório do Title ID, preservando exatamente essa estrutura.
 
 Exemplo:
 
 ```text
 SD:/luma/titles/0004000000120800/
 ├── romfs/
-│   ├── Layout/
-│   └── Script/
-└── code.ips
+└── exefs/
 ```
+
+A pasta `romfs/` contém os arquivos modificados do jogo, enquanto `exefs/` contém o patch de código necessário para partes da tradução que ficam no executável.
+
+Não instale apenas `romfs/`: para a tradução completa, mantenha também `exefs/`.
 
 6. Inicie Island Days normalmente.
 
@@ -83,7 +92,24 @@ SD:/luma/titles/0004000000120800/
 
 No Azahar, utilize a pasta de mods/LayeredFS do próprio jogo.
 
-A forma mais segura é abrir a localização de mods de **Island Days** pelo emulador e copiar a estrutura fornecida pelo patch, preservando as pastas `romfs` e `exefs`/patch de código quando presentes no pacote.
+1. Extraia o ZIP do patch PT-BR.
+2. No Azahar, abra a localização de mods de **Island Days**.
+3. Copie para essa pasta as duas pastas fornecidas no patch:
+
+```text
+romfs/
+exefs/
+```
+
+A estrutura final deve preservar as duas pastas:
+
+```text
+Island Days - Mod/
+├── romfs/
+└── exefs/
+```
+
+As duas são necessárias para o patch completo. Não copie apenas `romfs/`.
 
 Não misture os arquivos do patch PT-BR com um RomFS completo extraído do jogo sem necessidade.
 
