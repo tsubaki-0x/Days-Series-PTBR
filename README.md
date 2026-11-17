@@ -1,4 +1,4 @@
-<img width="1672" height="941" alt="suzu" src="https://github.com/user-attachments/assets/81a83a2f-29df-4a55-addd-7fb3a44ab4b5" />
+<img width="4805" height="2480" alt="OVERFLOWPROJECT-3" src="https://github.com/user-attachments/assets/ad424c6d-bf9e-459b-8b48-b0cb5a8d80e6" />
 
 # Days Series — Traduções PT-BR
 
