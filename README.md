@@ -1,4 +1,4 @@
-<img width="4805" height="2480" alt="OVERFLOWPROJECT-3" src="https://github.com/user-attachments/assets/ad424c6d-bf9e-459b-8b48-b0cb5a8d80e6" />
+<img width="4805" height="2480" alt="OVERFLOWDAYS" src="https://github.com/user-attachments/assets/b6c2e1b5-2dd3-4e3c-bc19-e6777402ed38" />
 
 # Days Series — Traduções PT-BR
 
