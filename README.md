@@ -1,7 +1,7 @@
 <img width="4805" height="2480" alt="OVERFLOWDAYS" src="https://github.com/user-attachments/assets/b6c2e1b5-2dd3-4e3c-bc19-e6777402ed38" />
 <p align="left">
   <sub>
-    Arte comissionada da ilustradora <b>Chokito</b>.<br> Para contato e comissões: Discord <code>chokitokita</code>
+    Arte comissionada da ilustradora <b>Chokito</b>.<br>
   </sub>
 </p>
 
